@@ -9,9 +9,5 @@ permalink: /en/contact/
 ## 📧 Details
 
 - **Email**: [{{ site.author.email }}](mailto:{{ site.author.email }})
-- **Office**: [office number], [building], [address]
-- **Phone**: +33 (0)X XX XX XX XX
-
-## 📍 Postal address
-
-[Laboratory, full postal address]
+- **Laboratory**: LISN-CNRS, Gif-sur-Yvette, France (Équipex+ CONTINUUM)
+- **Profiles**: [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil)

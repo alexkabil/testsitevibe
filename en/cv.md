@@ -2,139 +2,104 @@
 title: "CV"
 ref: cv
 permalink: /en/cv/
+description: "Full CV of Alexandre Kabil, research engineer in extended reality."
 ---
 
-# **Alexandre KABIL** 
+# Curriculum Vitae
 
-**CNRS researcher** | [Email](mailto:alexandre.kabil@cnrs.fr) | [ORCID](https://orcid.org/0000-0000-0000-0000) | [Google Scholar](https://scholar.google.fr/citations?user=...) | [ResearchGate](https://www.researchgate.net/profile/...)
+**Research Engineer in Extended Reality** — LISN-CNRS, Gif-sur-Yvette, France
+Bures-sur-Yvette (91) · [{{ site.author.email }}](mailto:{{ site.author.email }})
 
----
+## Professional experience
 
-## 📌 **Personal details**
- | **Field**          | **Details**                                                                 |
- |---------------------|-----------------------------------------------------------------------------|
- | **Address**         | CNRS, [Laboratory], [Address], [Postcode] [City], France       |
- | **Phone**       | +33 (0)X XX XX XX XX                                                        |
- | **Email**           | [alexandre.kabil@cnrs.fr](mailto:alexandre.kabil@cnrs.fr)                   |
- | **Website**        | [https://alexkabil.github.io/testsitevibe/en/](https://alexkabil.github.io/testsitevibe/en/)             |
- | **ORCID**           | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000)               |
- | **ResearchGate**    | [Profil ResearchGate](https://www.researchgate.net/profile/...)            |
+| Period | Position | Institution |
+|---|---|---|
+| Sept. 2022 – Aug. 2027 | **Research Engineer** (fixed-term until Aug. 2027) | LISN-CNRS (Équipex+ CONTINUUM), Gif-sur-Yvette |
+| July 2021 – Aug. 2022 | **Postdoctoral researcher** | LS2N-Nantes Université / IVADO (PACCE team), Nantes (1 year) and Montréal (2 months) |
+| Jan. 2020 – June 2021 | **Postdoctoral researcher** | Lab-STICC-IMT Atlantique (IHSEV team), Brest and Rennes |
+| Nov. 2016 – Dec. 2019 | **PhD student** | Lab-STICC-IMT Atlantique (IHSEV team), Brest |
+| July 2015 – Oct. 2016 | **Research Engineer** | CRNL-Inserm (Neuro-Immersion platform), Lyon |
+| Oct. 2013 – Apr. 2015 | **Study Engineer** | CERV-ENIB (ANR project TACTIC), Brest |
+| Dec. 2011 – Sept. 2013 | **Study Engineer** | CERV-ENIB (ANR CORVETTE and IMMERSIVITE project), Brest |
 
----
+### Mission details
 
-## 🎓 **Education**
- | **Year**       | **Degree**                          | **Institution**               | **Specialty**               |
- |-----------------|--------------------------------------|---------------------------------|-------------------------------|
- | 2015–2018       | **PhD in [Field]**            | University Paris-Saclay         | Thesis title            |
- | 2013–2015       | **Master in [Field]**              | University Pierre et Marie Curie | Spécialité                  |
- | 2010–2013       | **Bachelor in [Field]**             | University de Lyon              | Honours           |
+- **Research Engineer, LISN-CNRS (2022–2027)**: running the technical committee and coordinating the project's thirty platforms; organising the annual meetings and committee meetings; managing a €2M budget (equipment purchases, technology watch); supervising 4 engineers.
+- **Postdoc, LS2N (2021–2022)**: modelling, implementing and analysing collaboration indicators for a task carried out in a collaborative virtual environment.
+- **Postdoc, Lab-STICC (2020–2021)**: study of the coupling between a collaborative virtual environment and simulated or real cyber-physical systems.
+- **PhD (2016–2019)**: *CyberCOP 3D*, interactive and collaborative 3D visualisation of the security state of an information system.
+- **CRNL-Inserm (2015–2016)**: development and deployment of virtual reality solutions for neuroscience; administration of project-management tools.
+- **CERV-ENIB, TACTIC (2013–2015)**: adapting a Command and Control system to a touch tablet and studying interaction on mobile touch devices.
+- **CERV-ENIB, CORVETTE (2011–2013)**: natural-language usage models for action coordination in virtual environments, adaptation of a training serious game, evaluation scenarios.
 
----
+### Event organisation
 
-## 💼 **Professional experience**
- | **Period**       | **Position**                          | **Employer**                   | **Location**       |
- |-------------------|------------------------------------|---------------------------------|------------------------|
- | 2020–Present      | **Researcher**                      | CNRS                            | [City], France        |
- | 2018–2020         | **Postdoc**                   | Laboratory X, University Y      | [City], France        |
- | 2016–2018         | **PhD student**                       | Laboratoire Z                   | [City], France        |
+| Date | Event | Role |
+|---|---|---|
+| 2025–2027 | ACM SIGCHI | Organising a workshop at ParaCHI 2025; probable co-organiser of a CHI POD 2027 |
+| 2024, 2025, 2026 | AFXR – JFXR | Co-organiser of the XR days (formerly AFRV days) |
+| 2020, 2025, 2026 | Global-Code Game Jam | Co-organisation and supervision (about thirty hours) |
+| 2022–2026 | Équipex+ CONTINUUM | Project logistics, scientific and technical events, annual meetings |
+| 2023 | IAH department, LISN | Unity workshops for PhD students and academics, community animation |
+| 2018 | IHM'18 conference | Logistics organisation |
+| 2015, 2017, 2018 | Pint Of Science | Organiser of the festival in Brest |
 
----
-### **Position details**
-- **CNRS researcher (2020–Present)**
-  - Project: [Project name]
-  - Responsibilities: [Task description]
-  - Collaboration: [Partners or laboratories]
+### Juries
 
-- **Postdoc (2018–2020)**
-  - Topic: [Postdoc project title]
-  - Supervisor: [Name]
-  - Results: [Publications or advances]
+- **2026**: Laval Virtual Awards, jury member.
+- **2024–2025**: Équipex+ CONTINUUM, engineer recruitment jury.
+- **2023**: AFIHM, PhD award jury (review of two manuscripts).
 
----
+### Outreach and scientific communication
 
-## 🏆 **Awards and honours**
- | **Year** | **Award**               | **Organisation**          |
- |-----------|-------------------------------------|------------------------|
- | 2024      | [Award name]                 | Learned Society X      |
- | 2022      | [Grant name]          | Foundation Y            |
+- **2025**: IEEE VR 2025, Publicity Chair member.
+- **Since 2023**: secretary of AFIHM and mailing-list moderator.
+- **Since 2020**: secretary of AFXR (formerly AFRV) and editor of the weekly newsletter *Rêveries*.
+- **Since 2020**: Talk Cyber CNI (IMT Atlantique), hosting the Q&A of monthly cybersecurity keynotes.
+- **2018–2020**: Forum International de la Cybersécurité, presentation of a collaborative virtual environment prototype for cybersecurity.
+- **2017**: European Cyber Week, "my thesis in 180 seconds" challenge: **first place**.
 
----
+### Prototyping, design and training
 
-## 📚 **Publications** *(Selection)*
-### **Peer-reviewed journal articles**
-1. **Kabil, A.**, Dupont, J., & Martin, M. (2026).
-   *Article title on an innovative topic*.
-   **Nature Communications**, *12*(1), 1234.
-   [DOI:10.1038/s41467-026-12345-6](https://doi.org/10.1038/s41467-026-12345-6)
-   [PDF](/assets/pdf/article-2026.pdf)
+- **2020–2021**: Cyber CNI Chair (IMT Atlantique), virtual environments coupled with cyber-physical systems (digital twins, SCADA, cyber-ranges).
+- **2020**: ENIB, workshop on designing tangible interfaces to represent time at different scales.
+- **2014**: GDR-IGRV VR/AR summer school, participation and presentation of my work.
 
-2. **Kabil, A.** (2025).
-   *Another article title*.
-   **Science Advances**, *11*(5), eab1234.
-   [DOI:10.1126/sciadv.ab1234](https://doi.org/10.1126/sciadv.ab1234)
+## Teaching
 
-### **Book chapters**
-1. **Kabil, A.** (2024).
-   *Chapter title*.
-   In **Book title** (pp. 100–120). Publisher X.
-   [DOI:10.1007/978-3-030-12345-6_7](https://doi.org/10.1007/978-3-030-12345-6_7)
+See the [Teaching]({{ '/en/teaching/' | relative_url }}) page: over 290 hours (HCI, Java, C#, Unity, UML/OOP, SCRUM) and 12 supervised internships and projects.
 
----
-## 🎤 **Communications** *(Selection)*
- | **Year** | **Title**                          | **Conference**               | **Place**          |
- |-----------|-------------------------------------|-----------------------------|-------------------|
- | 2026      | Paper title           | International Conference   | Paris, France     |
- | 2025      | Another title                         | Symposium X                 | Berlin, Germany |
+## Publications and reviewing
 
----
+Full list on [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil) and on the [Publications]({{ '/en/publications/' | relative_url }}) page.
 
-## 🧪 **Research projects**
- | **Period** | **Project**                          | **Role**               | **Funder**       |
- |-------------|-------------------------------------|------------------------|--------------------|
- | 2023–2026   | [Project name]                     | Principal investigator            | ANR                |
- | 2021–2023   | [Another project]                      | Collaborator         | UE (Horizon 2020)  |
+## Skills
 
----
-## 📖 **Teaching**
- | **Year** | **Course**                          | **Level**       | **Institution**       | **Hours** |
- |-----------|-------------------------------------|------------------|-------------------------|--------------------|
- | 2026      | [Course name]                     | Master 2         | University A            | 24h lectures + 12h tutorials    |
- | 2025      | [Another course]                      | Bachelor 3        | University B            | 18h lectures              |
+| Area | Details |
+|---|---|
+| Development | **Unity3D (12 years)**, C# (main language), C++, UML, Java, Python |
+| Immersive technologies | OpenXR, Vuforia, VICON, HAPTION: mixed-reality headsets, haptic interfaces, motion capture |
+| Communication | REST, PSI, ZeroMQ: linking virtual reality applications with various systems |
+| Management | Git, Osmose, SCRUM |
+| Languages | English B2 (TOEFL 573, 2011), German: basic |
 
----
-## 🛠 **Skills**
-### **Languages**
-- **French**: Native
-- **English**: Fluent (TOEIC 950)
-- **Spanish**: Intermediate
+## Education
 
-### **Tools and methods**
- | **Category**       | **Skills**                                                                 |
- |----------------------|---------------------------------------------------------------------------------|
- | **Languages**         | Python, R, Bash, LaTeX, SQL                                                      |
- | **Software**        | MATLAB, LabVIEW, Git, Docker, Jupyter                                           |
- | **Methods**         | Advanced statistics, Machine Learning, Numerical modelling, Experimentation |
+| Period | Degree | Institution |
+|---|---|---|
+| 2020 | **CNU qualification**, section 27 – Computer Science (no. 20227346001, obtained 31/01/2020, renewal in progress) | |
+| 2016–2019 | **PhD in Computer Science** (Dec. 2019) — *CyberCOP 3D* | IMT Atlantique |
+| 2010–2011 | **Research Master's in Computer Science** (Sept. 2011) — Human-centred computer systems | UBO – Rennes 1 |
+| 2008–2011 | **Engineering degree** (Sept. 2011) — Computer science and embedded-systems control | ENSTA Bretagne |
+| 2005–2008 | **Preparatory classes** MPSI-PCSI-PSI* | Paris region |
 
----
-## 📝 **Supervision**
- | **Year** | **Type**               | **Student**       | **Topic**                          |
- |-----------|------------------------|-----------------------|-------------------------------------|
- | 2026      | PhD                  | Jean Dupont           | Thesis title                   |
- | 2025      | M2 internship              | Marie Martin          | Internship title                      |
+## Application examples
 
----
-## 🌍 **International collaborations**
-- **Laboratory X** (Germany) : Collaboration on [topic]
-- **University Y** (United States) : Joint project [project name]
+- **ForensicVR**: post-mortem analysis of a cyber-attack on a cyber-physical system. [Demo](https://alexkabil.github.io/ForensicNavigation/)
+- **Digital Twin XR**: digital twin of IMT Atlantique's CENSYBLE building (work in progress). [Demo](https://alexkabil.github.io/CensybleTest/)
+- **CPS-REST-Unity**: modelling of an industrial system and visualisation of SCADA data through a REST API. [Demo 1](https://alexkabil.github.io/DemoRestUnity/) · [Demo 2](https://alexkabil.github.io/DemoWaterPlant/)
+- **Collaborative Fischertechnik**: collaborative application for analysing an industrial system. [Demo](https://alexkabil.github.io/TestWebApp/)
 
----
-## 📞 **References**
-Available on request.
+## Interests
 
----
-## 📥 **Useful links**
-- [Google Scholar](https://scholar.google.fr/citations?user=...)
-- [ResearchGate](https://www.researchgate.net/profile/...)
-- [ORCID](https://orcid.org/0000-0000-0000-0000)
-- [LinkedIn](https://www.linkedin.com/in/alexandre-kabil/)
-- [Website](https://alexkabil.github.io/testsitevibe/en/)
+Guitar (maintenance, repair, music), reading (science fiction, epistemology).

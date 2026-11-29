@@ -4,11 +4,14 @@ ref: corvette
 permalink: /en/research/corvette/
 ---
 
-# Corvette Project
+# ANR project CORVETTE
 
-## 🔬 Themes
+**Period**: December 2011 – September 2013 · **Institution**: CERV-ENIB, Brest
 
-1. **Theme 1**: detailed description.
-2. **Theme 2**: detailed description.
+## 🔬 Contributions
+
+- Natural-language usage models for action coordination in virtual environments.
+- Adaptation of a training serious game.
+- Design of evaluation scenarios.
 
 [← Back to research]({{ '/en/research/' | relative_url }})

@@ -4,24 +4,22 @@ ref: publications
 permalink: /en/publications/
 ---
 
-# Publications
+# Publications and reviewing
 
-## 📄 Journal articles
+My full publication list is available on my HAL page: [cv.archives-ouvertes.fr/alexandre-kabil](https://cv.archives-ouvertes.fr/alexandre-kabil).
 
-1. **Kabil, A.**, & Dupont, J. (2026). *Article title*. **Journal name**, *Volume*(Issue), pages.
-   [DOI](https://doi.org/xx.xxxx/xxxx) · [PDF]({{ '/assets/pdf/article-1.pdf' | relative_url }})
-2. **Kabil, A.** (2025). *Another title*. **Another journal**, *Volume*(Issue), pages.
+## 📄 Informal communications
 
-## 📘 Book chapters
+- **2024**: A. Kabil, R. Gaugne and M. Beaudouin-Lafon, *"CONTINUUM, the French Research Infrastructure for Collaborative Interaction and Visualisation"*, ERCIM News no. 137.
 
-1. **Kabil, A.** (2024). *Chapter title*. In *Book title* (pp. xx-xx). Publisher.
+## 🔎 Peer reviewing
 
-## 🎤 Conference papers
+- **2024**: PacificVIS and CHI
+- **2021**: IEEE VR 2022 (4 papers); *Presence* (1 paper)
+- **2020**: International Conference on Cooperative Design, Visualization and Engineering
 
-1. **Kabil, A.** (2026). *Paper title*. Presented at [conference], [place].
+## 🔗 Profiles
 
-## 🔗 Academic profiles
-
+- [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil)
 {% if site.author.google_scholar != '' %}- [Google Scholar]({{ site.author.google_scholar }}){% endif %}
-{% if site.author.researchgate != '' %}- [ResearchGate]({{ site.author.researchgate }}){% endif %}
 {% if site.author.orcid != '' %}- [ORCID](https://orcid.org/{{ site.author.orcid }}){% endif %}

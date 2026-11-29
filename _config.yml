@@ -1,5 +1,5 @@
 title: "Alexandre KABIL"
-description: "Site professionnel d'Alexandre Kabil, CNRS - Professional website"
+description: "Alexandre Kabil, ingénieur de recherche en réalité étendue au LISN-CNRS - Research engineer in extended reality"
 url: "https://alexkabil.github.io"
 baseurl: "/testsitevibe"   # mettre "" si le site est publié à la racine (alexkabil.github.io)
 
@@ -8,8 +8,8 @@ languages: ["fr", "en"]
 
 author:
   name: "Alexandre KABIL"
-  email: "alexandre.kabil@---.fr"   # à renseigner (adresse réelle)
-  affiliation: "CNRS"
+  email: "alexandre.kabil@gmail.com"
+  affiliation: "LISN-CNRS - Ingénieur de recherche en réalité étendue"
   orcid: ""             # ex: 0000-0002-1825-0097 ; vide = lien masqué
   google_scholar: ""    # URL complète ; vide = lien masqué
   researchgate: ""

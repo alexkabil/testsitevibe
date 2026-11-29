@@ -4,11 +4,14 @@ ref: corvette
 permalink: /fr/recherche/corvette/
 ---
 
-# Projet Corvette
+# Projet ANR CORVETTE
 
-## 🔬 Thématiques
+**Période** : décembre 2011 – septembre 2013 · **Structure** : CERV-ENIB, Brest
 
-1. **Thème 1** : description détaillée.
-2. **Thème 2** : description détaillée.
+## 🔬 Contributions
+
+- Mise en place de modèles d'utilisation du langage naturel pour la coordination d'action en environnement virtuel.
+- Adaptation d'un serious game de formation.
+- Réalisation de scénarios d'évaluation.
 
 [← Retour à la recherche]({{ '/fr/recherche/' | relative_url }})

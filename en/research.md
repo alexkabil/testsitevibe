@@ -6,27 +6,28 @@ permalink: /en/research/
 
 # Research
 
-## 🔬 Research themes
+## 🔬 Themes
 
-My work focuses mainly on:
+1. **Collaborative virtual environments**: collaboration indicators, coupling with cyber-physical systems.
+2. **Immersive visualisation for cybersecurity**: *CyberCOP 3D*, post-mortem attack analysis, digital twins, SCADA and cyber-ranges.
+3. **Interaction**: touch and haptic interfaces, natural language and conversational agents.
+4. **Virtual reality for neuroscience** (CRNL-Inserm).
 
-1. **Theme 1**: detailed description.
-2. **Theme 2**: detailed description.
-3. **Theme 3**: detailed description.
+## 🧪 Projects
 
-## 🧪 Ongoing projects
+| Project | Description | Framework | Period |
+|---|---|---|---|
+| **CONTINUUM** | Coordination of 30 visualisation and interaction platforms, €2M budget | Équipex+, LISN-CNRS | 2022–2027 |
+| [Corvette]({{ '/en/research/corvette/' | relative_url }}) | Natural language for action coordination in virtual environments | ANR, CERV-ENIB | 2011–2013 |
+| [Tactic]({{ '/en/research/tactic/' | relative_url }}) | Command and Control on a touch tablet | ANR, CERV-ENIB | 2013–2015 |
 
-| Project | Description | Funding | Period |
-|---------|-------------|---------|--------|
-| [Corvette]({{ '/en/research/corvette/' | relative_url }}) | Description of the Corvette project. | ANR | 2023-2026 |
-| [Tactic]({{ '/en/research/tactic/' | relative_url }}) | Description of the Tactic project. | CNRS | 2024-2027 |
+## 🧰 Demonstrators
 
-## 📊 Collaborations
+- **ForensicVR**: post-mortem analysis of an attack on a cyber-physical system. [Demo](https://alexkabil.github.io/ForensicNavigation/)
+- **Digital Twin XR**: digital twin of the CENSYBLE building (in progress). [Demo](https://alexkabil.github.io/CensybleTest/)
+- **CPS-REST-Unity**: SCADA data through a REST API. [Demo 1](https://alexkabil.github.io/DemoRestUnity/) · [Demo 2](https://alexkabil.github.io/DemoWaterPlant/)
+- **Collaborative Fischertechnik**: collaborative analysis of an industrial system. [Demo](https://alexkabil.github.io/TestWebApp/)
 
-- **Laboratory X** (France): collaboration on [topic].
-- **University Y** (International): partnership on [topic].
+## 🤝 Community
 
-## 🎤 Recent talks
-
-- **2026**: talk title, [place], [date].
-- **2025**: talk title, [place], [date].
+Secretary of **AFXR** (*Rêveries* newsletter) and **AFIHM**; Publicity Chair of IEEE VR 2025; co-organiser of the XR days (2024–2026) and the CONTINUUM annual meetings.

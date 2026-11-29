@@ -24,5 +24,4 @@ Site Jekyll à tester avec `bundle install && bundle exec jekyll serve`
 
 - Renseigner `author.email`, `orcid`, `google_scholar`, `researchgate` dans `_config.yml`.
 - Remplacer les contenus `[entre crochets]` ; ajouter les PDF dans `assets/pdf/`.
-- Remplacer `art_1.jpg` (nom et image) par une vraie photo/logo.
 - Non vérifié : Ruby/Jekyll n'est pas installé ici, le build n'a donc pas été exécuté.
