@@ -1,66 +1,36 @@
-# _config.yml
 title: "Alexandre KABIL"
-description: "Site statique généré par Jekyll. Modifications en cours"
-url: "https://alexkabil.github.io"  # Remplacez par votre URL GitHub Pages
-baseurl: "/testsitevibe"  # Nom du dépôt GitHub (ex: "/mon-site")
+description: "Site professionnel d'Alexandre Kabil, CNRS - Professional website"
+url: "https://alexkabil.github.io"
+baseurl: "/testsitevibe"   # mettre "" si le site est publié à la racine (alexkabil.github.io)
 
-# Langues
-languages: ["fr", "en"]
 default_lang: "fr"
+languages: ["fr", "en"]
 
-# Informations du chercheur
 author:
   name: "Alexandre KABIL"
-  email: "alexandre.kabil@---.fr"
+  email: "alexandre.kabil@---.fr"   # à renseigner (adresse réelle)
   affiliation: "CNRS"
-  orcid: "0000-0000-0000-0000"  # Exemple d'ORCID
-  google_scholar: ""
+  orcid: ""             # ex: 0000-0002-1825-0097 ; vide = lien masqué
+  google_scholar: ""    # URL complète ; vide = lien masqué
   researchgate: ""
 
-# Paramètres Jekyll
-theme: minima  # Thème par défaut (peut être remplacé)
 markdown: kramdown
 highlighter: rouge
-permalink: /:title/
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
 
-# Navigation
-nav:
-  fr:
-    - title: "Accueil"
-      url: /fr/
-    - title: "CV"
-      url: /fr/cv
-    - title: "Recherche"
-      url: /fr/recherche
-      subitems:
-        - title: "Projet Corvette"
-          url: /fr/recherche/corvette
-        - title: "projet tactic"
-          url: /fr/recherche/tactic
-    - title: "Enseignements"
-      url: /fr/enseignements
-    - title: "Publications"
-      url: /fr/publications
-    - title: "Contact"
-      url: /fr/contact
-  en:
-    - title: "Home"
-      url: /en/
-    - title: "CV"
-      url: /en/cv
-    - title: "Research"
-      url: /en/recherche
-      subitems:
-        - title: "Corvette Project"
-          url: /en/research/corvette
-        - title: "Tactic Project"
-          url: /en/research/tactic
-    - title: "Teachings"
-      url: /en/enseignements
-    - title: "Publications"
-      url: /en/publications
-    - title: "Contact"
-      url: /en/contact
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+
+# Layout et langue appliqués automatiquement : plus besoin de les répéter dans
+# chaque page (les _config.yml par dossier de la v1 étaient ignorés par Jekyll).
+defaults:
+  - scope: { path: "fr" }
+    values: { layout: "page", lang: "fr" }
+  - scope: { path: "en" }
+    values: { layout: "page", lang: "en" }

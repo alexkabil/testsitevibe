@@ -1,11 +1,14 @@
 ---
-
-layout: page
 title: "Projet Tactic"
-lang: "fr"
-
+ref: tactic
+permalink: /fr/recherche/tactic/
 ---
 
-# Projet tactic
+# Projet Tactic
 
-## 🔬 C'était cool
+## 🔬 Thématiques
+
+1. **Thème 1** : description détaillée.
+2. **Thème 2** : description détaillée.
+
+[← Retour à la recherche]({{ '/fr/recherche/' | relative_url }})

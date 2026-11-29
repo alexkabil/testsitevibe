@@ -1,21 +1,22 @@
 ---
-
-layout: page
 title: "Home"
-lang: "en"
-
+ref: home
+permalink: /en/
+description: "CNRS researcher - work, CV, teaching and publications."
 ---
 
-Bienvenue sur mon site professionnel. Je suis chercheur au **CNRS** spécialisé en [votre domaine].
-Explorez mes travaux, mon CV, et mes enseignements via les onglets ci-dessus.
+# Welcome
 
----
-## 🔬 Domaines de recherche
-- Domaine 1
-- Domaine 2
-- Domaine 3
+I am a researcher at **CNRS**, specialised in [your field].
+Explore my work, my [CV]({{ '/en/cv/' | relative_url }}) and my teaching through the menu above.
 
----
-## 📅 Actualités
-- **2026** : Publication d'un article dans [Nom de la revue].
-- **2025** : Conférence internationale sur [sujet].
+## 🔬 Research areas
+
+- Area 1
+- Area 2
+- Area 3
+
+## 📅 News
+
+- **2026**: Article published in [Journal name].
+- **2025**: International conference on [topic].

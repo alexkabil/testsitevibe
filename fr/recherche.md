@@ -1,32 +1,32 @@
 ---
-
-layout: page
 title: "Recherche"
-lang: "fr"
-
+ref: research
+permalink: /fr/recherche/
 ---
 
 # Recherche
 
-## 🔬 **Thèmes de recherche**
+## 🔬 Thèmes de recherche
+
 Mes travaux portent principalement sur :
-1. **Thème 1** : Description détaillée.
-2. **Thème 2** : Description détaillée.
-3. **Thème 3** : Description détaillée.
 
----
-## 🧪 **Projets en cours**
-   Projet               | Description                          | Financeur       | Période       |
- |----------------------|--------------------------------------|-----------------|---------------|
- | Projet A             | Description du projet A.             | ANR             | 2023-2026     |
- | Projet B             | Description du projet B.             | CNRS            | 2024-2027     |
+1. **Thème 1** : description détaillée.
+2. **Thème 2** : description détaillée.
+3. **Thème 3** : description détaillée.
 
----
-## 📊 **Collaborations**
-- **Laboratoire X** (France) : Collaboration sur [sujet].
-- **Université Y** (International) : Partenariat sur [sujet].
+## 🧪 Projets en cours
 
----
-## 🎤 **Conférences récentes**
-- **2026** : Titre de la conférence, [Lieu], [Date].
-- **2025** : Titre de la conférence, [Lieu], [Date].
+| Projet | Description | Financeur | Période |
+|--------|-------------|-----------|---------|
+| [Corvette]({{ '/fr/recherche/corvette/' | relative_url }}) | Description du projet Corvette. | ANR | 2023-2026 |
+| [Tactic]({{ '/fr/recherche/tactic/' | relative_url }}) | Description du projet Tactic. | CNRS | 2024-2027 |
+
+## 📊 Collaborations
+
+- **Laboratoire X** (France) : collaboration sur [sujet].
+- **Université Y** (International) : partenariat sur [sujet].
+
+## 🎤 Conférences récentes
+
+- **2026** : titre de la conférence, [lieu], [date].
+- **2025** : titre de la conférence, [lieu], [date].

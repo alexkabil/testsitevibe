@@ -1,7 +1,7 @@
-# Version proposée (dossier MODIFICATIONS)
+# Version améliorée du site
 
-Site Jekyll autonome : à tester avec `bundle install && bundle exec jekyll serve`
-depuis ce dossier. Rien n'a été commité ni modifié hors de `MODIFICATIONS/`.
+Site Jekyll à tester avec `bundle install && bundle exec jekyll serve`
+à la racine du dépôt.
 
 ## Problèmes relevés dans la v1 → correctifs
 
@@ -25,9 +25,4 @@ depuis ce dossier. Rien n'a été commité ni modifié hors de `MODIFICATIONS/`.
 - Renseigner `author.email`, `orcid`, `google_scholar`, `researchgate` dans `_config.yml`.
 - Remplacer les contenus `[entre crochets]` ; ajouter les PDF dans `assets/pdf/`.
 - Remplacer `art_1.jpg` (nom et image) par une vraie photo/logo.
-- Pour adopter cette version : déplacer le contenu de `MODIFICATIONS/` à la racine
-  (en supprimant `data/`, `_layouts/footer.html`, `fr/_config.yml`, `en/_config.yml`,
-  `en/recherche.md`, `en/enseignements.md`, `en/research/`… remplacés ici).
-- Tant que `MODIFICATIONS/` reste dans le dépôt, ajouter `exclude: [MODIFICATIONS]`
-  au `_config.yml` actuel, sinon Jekyll le publiera aussi.
 - Non vérifié : Ruby/Jekyll n'est pas installé ici, le build n'a donc pas été exécuté.

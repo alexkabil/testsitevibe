@@ -1,37 +1,27 @@
 ---
-
-layout: page
 title: "Publications"
-lang: "en"
-
+ref: publications
+permalink: /en/publications/
 ---
 
 # Publications
 
-## 📄 **Articles dans des revues**
-1. **Kabil, A.**, & Dupont, J. (2026).
-   *Titre de l'article*.
-   **Nom de la Revue**, *Volume*(Numéro), pages.
-   [DOI:xx.xxxx/xxxx](https://doi.org/xx.xxxx/xxxx)   [PDF](/assets/pdf/article-1.pdf)
+## 📄 Journal articles
 
-2. **Kabil, A.** (2025).
-   *Autre titre*.
-   **Autre Revue**, *Volume*(Numéro), pages.
+1. **Kabil, A.**, & Dupont, J. (2026). *Article title*. **Journal name**, *Volume*(Issue), pages.
+   [DOI](https://doi.org/xx.xxxx/xxxx) · [PDF]({{ '/assets/pdf/article-1.pdf' | relative_url }})
+2. **Kabil, A.** (2025). *Another title*. **Another journal**, *Volume*(Issue), pages.
 
----
-## 📘 **Chapitres de livres**
-1. **Kabil, A.** (2024).
-   *Titre du chapitre*.
-   Dans *Titre du livre* (pp. xx-xx). Éditeur.
+## 📘 Book chapters
 
----
-## 🎤 **Communications**
-1. **Kabil, A.** (2026).
-   *Titre de la communication*.
-   Présenté à [Nom de la conférence], [Lieu].
+1. **Kabil, A.** (2024). *Chapter title*. In *Book title* (pp. xx-xx). Publisher.
 
----
-## 🔗 **Profil académique**
-- [Google Scholar]({{ site.author.google_scholar }})
-- [ResearchGate]({{ site.author.researchgate }})
-- [ORCID](https://orcid.org/{{ site.author.orcid }})
+## 🎤 Conference papers
+
+1. **Kabil, A.** (2026). *Paper title*. Presented at [conference], [place].
+
+## 🔗 Academic profiles
+
+{% if site.author.google_scholar != '' %}- [Google Scholar]({{ site.author.google_scholar }}){% endif %}
+{% if site.author.researchgate != '' %}- [ResearchGate]({{ site.author.researchgate }}){% endif %}
+{% if site.author.orcid != '' %}- [ORCID](https://orcid.org/{{ site.author.orcid }}){% endif %}

@@ -1,17 +1,17 @@
 ---
-
-layout: page
 title: "Contact"
-lang: "en"
-
+ref: contact
+permalink: /en/contact/
 ---
 
-# Contact me when you can
+# Contact
 
-## 📧 **Coordonnées**
-- **Email** : [{{ site.author.email }}](mailto:{{ site.author.email }})
-- **Bureau** : [Numéro de bureau], [Nom du bâtiment], [Adresse]
-- **Téléphone** : +33 (0)X XX XX XX XX
+## 📧 Details
 
----
-## 📍 **Adresse postale**
+- **Email**: [{{ site.author.email }}](mailto:{{ site.author.email }})
+- **Office**: [office number], [building], [address]
+- **Phone**: +33 (0)X XX XX XX XX
+
+## 📍 Postal address
+
+[Laboratory, full postal address]

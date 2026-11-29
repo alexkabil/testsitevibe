@@ -1,15 +1,14 @@
 ---
-
-layout: page
-title: "tactic project"
-lang: "en"
-
+title: "Tactic Project"
+ref: tactic
+permalink: /en/research/tactic/
 ---
 
-# seconds project
+# Tactic Project
 
-## 🔬 thematics
-Mes travaux portent principalement sur :
-1. **Thème 1** : Description détaillée.
-2. **Thème 2** : Description détaillée.
-3. **Thème 3** : Description détaillée.
+## 🔬 Themes
+
+1. **Theme 1**: detailed description.
+2. **Theme 2**: detailed description.
+
+[← Back to research]({{ '/en/research/' | relative_url }})

@@ -1,25 +1,7 @@
 ---
-layout: page
-title: "Curriculum"
-lang: "fr"
-# Metadata pour Pandoc (optionnel, utile pour la conversion)
-title: "CV - Alexandre KABIL"
-author: "Alexandre KABIL"
-date: "Septembre 2026"
-geometry: "a4paper, left=2cm, right=2cm, top=2cm, bottom=2cm"
-fontsize: 11pt
-linestretch: 1.15
-header-includes:  
-  \usepackage[utf8]{inputenc}
-  \usepackage[T1]{fontenc}
-  \usepackage{lmodern}
-  \usepackage{hyperref}
-  \hypersetup{
-    colorlinks=true,
-    linkcolor=blue,
-    urlcolor=blue,
-    citecolor=blue
-  }
+title: "CV"
+ref: cv
+permalink: /fr/cv/
 ---
 
 # **Alexandre KABIL** 

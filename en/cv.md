@@ -1,158 +1,140 @@
 ---
-layout: page
-title: "Curriculum"
-lang: "en"
-# Metadata pour Pandoc (optionnel, utile pour la conversion)
-title: "CV - Alexandre KABIL"
-author: "Alexandre KABIL"
-date: "Septembre 2026"
-geometry: "a4paper, left=2cm, right=2cm, top=2cm, bottom=2cm"
-fontsize: 11pt
-linestretch: 1.15
-header-includes:  
-  \usepackage[utf8]{inputenc}
-  \usepackage[T1]{fontenc}
-  \usepackage{lmodern}
-  \usepackage{hyperref}
-  \hypersetup{
-    colorlinks=true,
-    linkcolor=blue,
-    urlcolor=blue,
-    citecolor=blue
-  }
+title: "CV"
+ref: cv
+permalink: /en/cv/
 ---
 
 # **Alexandre KABIL** 
 
-**Project manager** | [Email](mailto:alexandre.kabil@cnrs.fr) | [ORCID](https://orcid.org/0000-0000-0000-0000) | [Google Scholar](https://scholar.google.fr/citations?user=...) | [ResearchGate](https://www.researchgate.net/profile/...)
+**CNRS researcher** | [Email](mailto:alexandre.kabil@cnrs.fr) | [ORCID](https://orcid.org/0000-0000-0000-0000) | [Google Scholar](https://scholar.google.fr/citations?user=...) | [ResearchGate](https://www.researchgate.net/profile/...)
 
 ---
 
-## 📌 **Personal data**
- | **Champ**          | **Détails**                                                                 |
+## 📌 **Personal details**
+ | **Field**          | **Details**                                                                 |
  |---------------------|-----------------------------------------------------------------------------|
- | **Adresse**         | CNRS, [Nom du laboratoire], [Adresse], [Code postal] [Ville], France       |
- | **Téléphone**       | +33 (0)X XX XX XX XX                                                        |
+ | **Address**         | CNRS, [Laboratory], [Address], [Postcode] [City], France       |
+ | **Phone**       | +33 (0)X XX XX XX XX                                                        |
  | **Email**           | [alexandre.kabil@cnrs.fr](mailto:alexandre.kabil@cnrs.fr)                   |
- | **Site web**        | [https://votre-site.github.io](https://votre-site.github.io)             |
+ | **Website**        | [https://alexkabil.github.io/testsitevibe/en/](https://alexkabil.github.io/testsitevibe/en/)             |
  | **ORCID**           | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000)               |
  | **ResearchGate**    | [Profil ResearchGate](https://www.researchgate.net/profile/...)            |
 
 ---
 
-## 🎓 **Formation**
- | **Année**       | **Diplôme**                          | **Établissement**               | **Spécialité**               |
+## 🎓 **Education**
+ | **Year**       | **Degree**                          | **Institution**               | **Specialty**               |
  |-----------------|--------------------------------------|---------------------------------|-------------------------------|
- | 2015–2018       | **Doctorat en [Domaine]**            | Université Paris-Saclay         | Titre de la thèse            |
- | 2013–2015       | **Master en [Domaine]**              | Université Pierre et Marie Curie | Spécialité                  |
- | 2010–2013       | **Licence en [Domaine]**             | Université de Lyon              | Mention Assez Bien           |
+ | 2015–2018       | **PhD in [Field]**            | University Paris-Saclay         | Thesis title            |
+ | 2013–2015       | **Master in [Field]**              | University Pierre et Marie Curie | Spécialité                  |
+ | 2010–2013       | **Bachelor in [Field]**             | University de Lyon              | Honours           |
 
 ---
 
-## 💼 **Expérience professionnelle**
- | **Période**       | **Poste**                          | **Employeur**                   | **Localisation**       |
+## 💼 **Professional experience**
+ | **Period**       | **Position**                          | **Employer**                   | **Location**       |
  |-------------------|------------------------------------|---------------------------------|------------------------|
- | 2020–Présent      | **Chercheur**                      | CNRS                            | [Ville], France        |
- | 2018–2020         | **Postdoctorant**                   | Laboratoire X, Université Y      | [Ville], France        |
- | 2016–2018         | **Doctorant**                       | Laboratoire Z                   | [Ville], France        |
+ | 2020–Present      | **Researcher**                      | CNRS                            | [City], France        |
+ | 2018–2020         | **Postdoc**                   | Laboratory X, University Y      | [City], France        |
+ | 2016–2018         | **PhD student**                       | Laboratoire Z                   | [City], France        |
 
 ---
-### **Détails des postes**
-- **Chercheur au CNRS (2020–Présent)**
-  - Projet : [Nom du projet]
-  - Responsabilités : [Description des tâches]
-  - Collaboration : [Partenaires ou laboratoires]
+### **Position details**
+- **CNRS researcher (2020–Present)**
+  - Project: [Project name]
+  - Responsibilities: [Task description]
+  - Collaboration: [Partners or laboratories]
 
-- **Postdoctorant (2018–2020)**
-  - Sujet : [Titre du projet postdoctoral]
-  - Encadrant : [Nom du responsable]
-  - Résultats : [Publications ou avancées]
+- **Postdoc (2018–2020)**
+  - Topic: [Postdoc project title]
+  - Supervisor: [Name]
+  - Results: [Publications or advances]
 
 ---
 
-## 🏆 **Prix et distinctions**
- | **Année** | **Prix/Distinction**               | **Organisme**          |
+## 🏆 **Awards and honours**
+ | **Year** | **Award**               | **Organisation**          |
  |-----------|-------------------------------------|------------------------|
- | 2024      | Prix [Nom du prix]                 | Société Savante X      |
- | 2022      | Bourse [Nom de la bourse]          | Fondation Y            |
+ | 2024      | [Award name]                 | Learned Society X      |
+ | 2022      | [Grant name]          | Foundation Y            |
 
 ---
 
-## 📚 **Publications** *(Sélection)*
-### **Articles dans des revues à comité de lecture**
+## 📚 **Publications** *(Selection)*
+### **Peer-reviewed journal articles**
 1. **Kabil, A.**, Dupont, J., & Martin, M. (2026).
-   *Titre de l'article sur un sujet innovant*.
+   *Article title on an innovative topic*.
    **Nature Communications**, *12*(1), 1234.
    [DOI:10.1038/s41467-026-12345-6](https://doi.org/10.1038/s41467-026-12345-6)
    [PDF](/assets/pdf/article-2026.pdf)
 
 2. **Kabil, A.** (2025).
-   *Autre titre d'article*.
+   *Another article title*.
    **Science Advances**, *11*(5), eab1234.
    [DOI:10.1126/sciadv.ab1234](https://doi.org/10.1126/sciadv.ab1234)
 
-### **Chapitres de livres**
+### **Book chapters**
 1. **Kabil, A.** (2024).
-   *Titre du chapitre*.
-   Dans **Titre du livre** (pp. 100–120). Éditeur X.
+   *Chapter title*.
+   In **Book title** (pp. 100–120). Publisher X.
    [DOI:10.1007/978-3-030-12345-6_7](https://doi.org/10.1007/978-3-030-12345-6_7)
 
 ---
-## 🎤 **Communications** *(Sélection)*
- | **Année** | **Titre**                          | **Conférence**               | **Lieu**          |
+## 🎤 **Communications** *(Selection)*
+ | **Year** | **Title**                          | **Conference**               | **Place**          |
  |-----------|-------------------------------------|-----------------------------|-------------------|
- | 2026      | Titre de la communication           | Conférence Internationale   | Paris, France     |
- | 2025      | Autre titre                         | Symposium X                 | Berlin, Allemagne |
+ | 2026      | Paper title           | International Conference   | Paris, France     |
+ | 2025      | Another title                         | Symposium X                 | Berlin, Germany |
 
 ---
 
-## 🧪 **Projets de recherche**
- | **Période** | **Projet**                          | **Rôle**               | **Financeur**       |
+## 🧪 **Research projects**
+ | **Period** | **Project**                          | **Role**               | **Funder**       |
  |-------------|-------------------------------------|------------------------|--------------------|
- | 2023–2026   | [Nom du projet]                     | Responsable            | ANR                |
- | 2021–2023   | [Autre projet]                      | Collaborateur         | UE (Horizon 2020)  |
+ | 2023–2026   | [Project name]                     | Principal investigator            | ANR                |
+ | 2021–2023   | [Another project]                      | Collaborator         | UE (Horizon 2020)  |
 
 ---
-## 📖 **Enseignements**
- | **Année** | **Cours**                          | **Niveau**       | **Établissement**       | **Volume horaire** |
+## 📖 **Teaching**
+ | **Year** | **Course**                          | **Level**       | **Institution**       | **Hours** |
  |-----------|-------------------------------------|------------------|-------------------------|--------------------|
- | 2026      | [Nom du cours]                     | Master 2         | Université A            | 24h CM + 12h TD    |
- | 2025      | [Autre cours]                      | Licence 3        | Université B            | 18h CM              |
+ | 2026      | [Course name]                     | Master 2         | University A            | 24h lectures + 12h tutorials    |
+ | 2025      | [Another course]                      | Bachelor 3        | University B            | 18h lectures              |
 
 ---
-## 🛠 **Compétences**
-### **Langues**
-- **Français** : Natif
-- **Anglais** : Courant (TOEIC 950)
-- **Espagnol** : Intermédiaire
+## 🛠 **Skills**
+### **Languages**
+- **French**: Native
+- **English**: Fluent (TOEIC 950)
+- **Spanish**: Intermediate
 
-### **Outils et méthodes**
- | **Catégorie**       | **Compétences**                                                                 |
+### **Tools and methods**
+ | **Category**       | **Skills**                                                                 |
  |----------------------|---------------------------------------------------------------------------------|
- | **Langages**         | Python, R, Bash, LaTeX, SQL                                                      |
- | **Logiciels**        | MATLAB, LabVIEW, Git, Docker, Jupyter                                           |
- | **Méthodes**         | Statistiques avancées, Machine Learning, Modélisation numérique, Expérimentation |
+ | **Languages**         | Python, R, Bash, LaTeX, SQL                                                      |
+ | **Software**        | MATLAB, LabVIEW, Git, Docker, Jupyter                                           |
+ | **Methods**         | Advanced statistics, Machine Learning, Numerical modelling, Experimentation |
 
 ---
-## 📝 **Encadrement**
- | **Année** | **Type**               | **Étudiant(e)**       | **Sujet**                          |
+## 📝 **Supervision**
+ | **Year** | **Type**               | **Student**       | **Topic**                          |
  |-----------|------------------------|-----------------------|-------------------------------------|
- | 2026      | Thèse                  | Jean Dupont           | Titre de la thèse                   |
- | 2025      | Stage M2              | Marie Martin          | Titre du stage                      |
+ | 2026      | PhD                  | Jean Dupont           | Thesis title                   |
+ | 2025      | M2 internship              | Marie Martin          | Internship title                      |
 
 ---
-## 🌍 **Collaborations internationales**
-- **Laboratoire X** (Allemagne) : Collaboration sur [sujet]
-- **Université Y** (États-Unis) : Projet commun [nom du projet]
+## 🌍 **International collaborations**
+- **Laboratory X** (Germany) : Collaboration on [topic]
+- **University Y** (United States) : Joint project [project name]
 
 ---
-## 📞 **Références**
-Disponibles sur demande.
+## 📞 **References**
+Available on request.
 
 ---
-## 📥 **Liens utiles**
+## 📥 **Useful links**
 - [Google Scholar](https://scholar.google.fr/citations?user=...)
 - [ResearchGate](https://www.researchgate.net/profile/...)
 - [ORCID](https://orcid.org/0000-0000-0000-0000)
 - [LinkedIn](https://www.linkedin.com/in/alexandre-kabil/)
-- [Site web](https://votre-site.github.io)
+- [Website](https://alexkabil.github.io/testsitevibe/en/)
