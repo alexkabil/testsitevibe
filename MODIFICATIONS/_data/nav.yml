@@ -1,0 +1,27 @@
+# ref = identifiant commun aux versions FR/EN d'une page : il sert à l'état actif
+# du menu et au changement de langue vers la page équivalente.
+- ref: home
+  url: { fr: /fr/, en: /en/ }
+  title: { fr: Accueil, en: Home }
+- ref: cv
+  url: { fr: /fr/cv/, en: /en/cv/ }
+  title: { fr: CV, en: CV }
+- ref: research
+  url: { fr: /fr/recherche/, en: /en/research/ }
+  title: { fr: Recherche, en: Research }
+  children:
+    - ref: corvette
+      url: { fr: /fr/recherche/corvette/, en: /en/research/corvette/ }
+      title: { fr: Projet Corvette, en: Corvette Project }
+    - ref: tactic
+      url: { fr: /fr/recherche/tactic/, en: /en/research/tactic/ }
+      title: { fr: Projet Tactic, en: Tactic Project }
+- ref: teaching
+  url: { fr: /fr/enseignements/, en: /en/teaching/ }
+  title: { fr: Enseignements, en: Teaching }
+- ref: publications
+  url: { fr: /fr/publications/, en: /en/publications/ }
+  title: { fr: Publications, en: Publications }
+- ref: contact
+  url: { fr: /fr/contact/, en: /en/contact/ }
+  title: { fr: Contact, en: Contact }

@@ -1,0 +1,46 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign other = "fr" %}
+{% for l in site.languages %}{% if l != lang %}{% assign other = l %}{% endif %}{% endfor %}
+
+{%- comment -%} Page équivalente dans l'autre langue (repli : accueil de cette langue) {%- endcomment -%}
+{% assign switch_url = '/' | append: other | append: '/' %}
+{% for n in site.data.nav %}
+  {% if n.ref == page.ref %}{% assign switch_url = n.url[other] %}{% endif %}
+  {% for c in n.children %}{% if c.ref == page.ref %}{% assign switch_url = c.url[other] %}{% endif %}{% endfor %}
+{% endfor %}
+
+<nav class="navbar" aria-label="{{ site.data.i18n.nav_label[lang] }}">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+    {{ site.data.i18n.menu[lang] }}
+  </button>
+  <ul class="nav-list" id="nav-list">
+    {% for item in site.data.nav %}
+      {% assign in_section = false %}
+      {% for c in item.children %}{% if c.ref == page.ref %}{% assign in_section = true %}{% endif %}{% endfor %}
+      <li class="nav-item{% if item.children %} dropdown{% endif %}">
+        <a href="{{ item.url[lang] | relative_url }}"
+           {% if page.ref == item.ref %}class="active" aria-current="page"{% elsif in_section %}class="active"{% endif %}>
+          {{ item.title[lang] }}
+        </a>
+        {% if item.children %}
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-label="{{ item.title[lang] }} (sous-menu / submenu)">▾</button>
+          <ul class="dropdown-menu">
+            {% for c in item.children %}
+              <li>
+                <a href="{{ c.url[lang] | relative_url }}"
+                   {% if page.ref == c.ref %}class="active" aria-current="page"{% endif %}>
+                  {{ c.title[lang] }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  <div class="lang-selector" role="group" aria-label="{{ site.data.i18n.lang_label[lang] }}">
+    <a href="{{ switch_url | relative_url }}" class="lang-link" hreflang="{{ other }}" lang="{{ other }}"
+       title="{{ site.data.i18n.lang_name[other] }}">{{ other | upcase }}</a>
+  </div>
+</nav>

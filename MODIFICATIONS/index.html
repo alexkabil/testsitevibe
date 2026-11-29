@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Alexandre KABIL</title>
+  <link rel="canonical" href="{{ '/fr/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/fr/' | relative_url }}">
+  <script>
+    // Redirige selon la langue du navigateur (EN si anglais, FR sinon)
+    var en = (navigator.language || '').toLowerCase().indexOf('en') === 0;
+    location.replace('{{ "/" | relative_url }}' + (en ? 'en/' : 'fr/'));
+  </script>
+</head>
+<body>
+  <p><a href="{{ '/fr/' | relative_url }}">Français</a> · <a href="{{ '/en/' | relative_url }}">English</a></p>
+</body>
+</html>

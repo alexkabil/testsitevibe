@@ -1,0 +1,16 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% if page.ref %}
+  {% assign alt = nil %}
+  {% for n in site.data.nav %}
+    {% if n.ref == page.ref %}{% assign alt = n %}{% endif %}
+    {% for c in n.children %}{% if c.ref == page.ref %}{% assign alt = c %}{% endif %}{% endfor %}
+  {% endfor %}
+  {% if alt %}
+    {% for l in site.languages %}
+      <link rel="alternate" hreflang="{{ l }}" href="{{ alt.url[l] | absolute_url }}">
+    {% endfor %}
+  {% endif %}
+{% endif %}

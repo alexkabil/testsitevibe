@@ -1,0 +1,7 @@
+skip:       { fr: "Aller au contenu", en: "Skip to content" }
+menu:       { fr: "Menu", en: "Menu" }
+nav_label:  { fr: "Navigation principale", en: "Main navigation" }
+lang_label: { fr: "Choix de la langue", en: "Language selection" }
+lang_name:  { fr: "Français", en: "English" }
+rights:     { fr: "Tous droits réservés.", en: "All rights reserved." }
+logo_alt:   { fr: "Photo d'Alexandre Kabil", en: "Photo of Alexandre Kabil" }
