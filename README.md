@@ -3,6 +3,7 @@
 # à faire
 - build jeckyll en local
 - tester avec ovh
+- ajout secrets
 
 Site Jekyll à tester avec `bundle install && bundle exec jekyll serve`
 à la racine du dépôt.
