@@ -1,0 +1,40 @@
+# À placer dans le dépôt : .github/workflows/deploy-ovh.yml
+# À chaque push sur la branche, GitHub construit le site Jekyll
+# pour https://kabil.fr puis l'envoie par FTP sur l'hébergement OVH.
+name: Déployer sur kabil.fr (OVH)
+
+on:
+  push:
+    branches: [claudebranche]
+  workflow_dispatch:
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      # Remplace l'adresse GitHub Pages par kabil.fr, sans toucher à _config.yml
+      - name: Configuration pour kabil.fr
+        run: |
+          printf 'url: "https://kabil.fr"\nbaseurl: ""\n' > _config_ovh.yml
+
+      - name: Construire le site
+        run: bundle exec jekyll build --config _config.yml,_config_ovh.yml
+        env:
+          JEKYLL_ENV: production
+
+      - name: Envoyer sur OVH
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.OVH_FTP_SERVER }}
+          username: ${{ secrets.OVH_FTP_USER }}
+          password: ${{ secrets.OVH_FTP_PASSWORD }}
+          protocol: ftp
+          local-dir: ./_site/
+          server-dir: ./www/
