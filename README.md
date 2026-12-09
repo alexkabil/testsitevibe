@@ -1,5 +1,9 @@
 # Version améliorée du site
 
+# à faire
+- build jeckyll en local
+- tester avec ovh
+
 Site Jekyll à tester avec `bundle install && bundle exec jekyll serve`
 à la racine du dépôt.
 
