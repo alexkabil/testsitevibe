@@ -1,0 +1,625 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+/* ==========================================================================
+   CV : feuille de style de base (pilotée par des variables CSS)
+   Les variables sont modifiées dans l'onglet « Mise en page » ;
+   cette feuille, elle, ne change pas.
+   ========================================================================== */
+:root {
+    /* Couleurs */
+    --color-main: #1a2a3a;      /* nom, titres de section, filet */
+    --color-text: #000000;      /* texte courant */
+    --color-muted: #555555;     /* couleur secondaire : contact + valeur par défaut des trois suivantes */
+    /* --color-date, --color-h4, --color-subtitle : non définies par défaut
+       (= --color-muted) ; à définir pour colorer dates, sous-sections, sous-titre séparément */
+    --color-line: #dddddd;      /* filets fins */
+    --color-accent: #1a2a3a;    /* liens, décorations de thème */
+    --color-bg: #ffffff;        /* fond de la page */
+
+    /* Polices */
+    --font-body: Georgia, 'Times New Roman', serif;
+    --font-meta: Arial, Helvetica, sans-serif;   /* dates, contact */
+
+    /* Tailles */
+    --size-body: 10.5pt;
+    --size-date: 9.5pt;
+    --size-h1: 22pt;
+    --size-h2: 14pt;
+    --size-h3: 12pt;
+    --size-h4: 10.5pt;
+    --size-contact: 9pt;
+    --line-height: 1.45;
+
+    /* Grille des entrées */
+    --date-col: 110px;          /* largeur de la colonne des dates */
+    /* --date-max (non défini par défaut = colonne fixe) : mettre max-content pour
+       qu'une date longue reste sur une ligne et élargisse la colonne de son entrée seulement */
+    --col-gap: 14px;            /* espace date / texte */
+    --item-gap: 8px;            /* espace entre deux entrées */
+    --section-gap: 20px;        /* espace avant un titre de section */
+
+    /* Photo */
+    --photo-w: 90px;
+    --photo-h: 110px;
+    --photo-radius: 4px;
+
+    /* Style des titres */
+    --h3-transform: uppercase;  /* uppercase | none | capitalize */
+    --h4-variant: small-caps;   /* small-caps | normal */
+}
+
+@page { size: A4; }
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    font-variant-numeric: lining-nums;
+    line-height: var(--line-height);
+    color: var(--color-text);
+    background: var(--color-bg);
+    margin: 0;
+}
+
+.cv-page {
+    box-sizing: border-box;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--color-bg);
+}
+
+a { color: var(--color-accent); }
+
+/* --- En-tête ------------------------------------------------------------- */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+.header-text h1 {
+    font-size: var(--size-h1);
+    margin: 0 0 4px 0;
+    color: var(--color-main);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.header-text h2 {
+    font-size: var(--size-h2);
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 8px 0;
+    color: var(--color-subtitle, var(--color-muted));
+}
+.contact-info {
+    font-family: var(--font-meta);
+    font-size: var(--size-contact);
+    color: var(--color-muted);
+    margin: 0;
+}
+.header-photo img {
+    width: var(--photo-w);
+    height: var(--photo-h);
+    object-fit: cover;
+    object-position: center top;
+    border-radius: var(--photo-radius);
+    border: 1px solid var(--color-line);
+}
+.separator {
+    border: 0;
+    border-top: 2px solid var(--color-main);
+    margin: 0 0 16px 0;
+}
+.profile { margin: 0 0 8px 0; text-align: justify; }
+
+/* --- Titres -------------------------------------------------------------- */
+h3 {
+    font-size: var(--size-h3);
+    color: var(--color-main);
+    border-bottom: 1px solid var(--color-line);
+    padding-bottom: 3px;
+    margin: var(--section-gap) 0 8px 0;
+    text-transform: var(--h3-transform);
+    letter-spacing: 0.5px;
+    break-after: avoid;
+}
+h4 {
+    font-size: var(--size-h4);
+    font-variant: var(--h4-variant);
+    color: var(--color-h4, var(--color-muted));
+    margin: calc(var(--section-gap) * 0.6) 0 4px 0;
+    letter-spacing: 0.5px;
+    break-after: avoid;
+}
+
+/* --- Entrées : colonne date + texte -------------------------------------- */
+h5 {
+    display: grid;
+    grid-template-columns: minmax(var(--date-col), var(--date-max, var(--date-col))) 1fr;
+    column-gap: var(--col-gap);
+    align-items: baseline;
+    font-size: var(--size-body);
+    font-weight: normal;
+    color: var(--color-text);
+    margin: var(--item-gap) 0 2px 0;
+    line-height: var(--line-height);
+    break-after: avoid;
+}
+h5 .date {
+    font-family: var(--font-meta);
+    font-size: var(--size-date);
+    font-weight: bold;
+    color: var(--color-date, var(--color-muted));
+}
+ul {
+    margin: 2px 0 4px 0;
+    padding-left: calc(var(--date-col) + var(--col-gap) + 1em);
+}
+li { margin-bottom: 2px; }
+p { margin: 4px 0; }
+
+/* --- Une entrée (ligne + puces) n'est jamais coupée entre deux pages ----- */
+.entry { break-inside: avoid; page-break-inside: avoid; }
+/* Sous-section titrée : non coupée si elle tient sur une page.
+   --subsection-break: auto  -> autorise la coupure entre ses entrées */
+.subsection { break-inside: var(--subsection-break, avoid); }
+li { break-inside: avoid; }
+/* Une ligne d'entrée sans puces est le dernier enfant de son bloc : son
+   « break-after: avoid » remonterait au bloc et souderait toutes les entrées
+   sans puces entre elles (trous en bas de page). On l'annule dans ce cas. */
+h5:last-child, h4:last-child, h3:last-child { break-after: auto; }
+/* Le texte d'introduction d'une section reste avec ce qui le suit : sinon le
+   titre et son paragraphe restent seuls en bas de page. */
+h3 + p, h3 + p + p, h3 + p + p + p { break-after: avoid; }
+
+/* --- Blocs dépliables ---------------------------------------------------- */
+details { margin: 4px 0; }
+.section-toggle {
+    font-family: var(--font-meta);
+    font-size: var(--size-date);
+    color: var(--color-accent);
+    cursor: pointer;
+}
+
+.hidden { display: none !important; }
+
+/* --- Format court (classe "short" sur .cv-page) : tout plus dense -------- */
+.cv-page.short {
+    --size-body: 9.5pt;
+    --size-date: 8.5pt;
+    --size-h1: 19pt;
+    --size-h2: 12pt;
+    --size-h3: 11pt;
+    --size-h4: 9.5pt;
+    --size-contact: 8.5pt;
+    --line-height: 1.33;
+    --date-col: 100px;
+    --item-gap: 4px;
+    --section-gap: 12px;
+    --photo-w: 75px;
+    --photo-h: 92px;
+}
+.cv-page.short li { margin-bottom: 1px; }
+
+/* --- Impression (PDF) ---------------------------------------------------- */
+@media print {
+    .cv-page { max-width: none; padding: 0; margin: 0; }
+    details > summary { display: none !important; }
+    .avoid-break { break-inside: avoid; }
+}
+
+/* ===== Réglages personnalisés ===== */
+:root, .cv-page.short {
+    --color-muted: #b70202;
+    --size-h4: 13pt;
+    --color-h4: #7010a9;
+    --color-subtitle: #b91200;
+    --color-date: #16a34f;
+    --size-contact: 8.5pt;
+    --line-height: 1.4;
+    --date-col: 100px;
+    --section-gap: 18px;
+    --item-gap: 12px;
+}
+
+</style></head><body><title>Alexandre Kabil – Curriculum Vitae</title>
+<div class="cv-page">
+<div class="header-container">
+    <div class="header-text">
+        <h1>Alexandre Kabil</h1>
+        <h2>Ingénieur de Recherche RV, chef de projet Equipex+ CONTINUUM</h2>
+        <p class="contact-info">
+            alexandre@kabil.fr · alexandre.kabil@proton.me <br>
+            https://orcid.org/0000-0002-6240-6407
+        </p>
+    </div>
+</div>
+<hr class="separator">
+<h3>Expériences Professionnelles</h3>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">Août 2027 <br> Septembre 2022</span> <span><strong>Chef de projet</strong> Equipex + CONTINUUM, <em>CNRS-LISN, équipe Ex-Situ</em>, Gif-sur-Yvette</span></h5>
+<ul>
+<li>Organisation des comités opérationnels et coordination des plateformes du projet</li>
+<li>Veilles technologiques et scientifiques, suivi des actions et rapports</li>
+<li>Gestion d'un budget de 2 M€ : achats d'équipements</li>
+<li>Encadrement de 4 ingénieurs et des groupes de travail</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Août 2022 <br> Juillet 2021</span> <span><strong>Post-doctorant</strong>, <em>IMT Atlantique-LS2N, équipe PACCE</em>, Nantes et Montréal (2 mois)</span></h5>
+<ul>
+<li>Modélisation, implémentation et analyse d'indices de collaboration pour la réalisation d'une tâche dans un environnement virtuel collaboratif (System As A Collaborator)</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Juin 2021 <br> Janvier 2020</span> <span><strong>Post-doctorant</strong>, <em>IMT Atlantique-Lab-STICC, équipe IHSEV</em>, Brest et Rennes</span></h5>
+<ul>
+<li>Étude du couplage d'un Environnement Virtuel Collaboratif et de systèmes cyber-physiques simulés ou non</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Décembre 2019 <br> Novembre 2016</span> <span><strong>Doctorant</strong>, <em>IMT Atlantique-Lab-STICC, équipe IHSEV</em>, Brest</span></h5>
+<ul>
+<li>CyberCOP 3D : visualisation 3D interactive et collaborative de l'état de sécurité d'un système informatique</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Octobre 2016 <br> Juillet 2015</span> <span><strong>Ingénieur de Recherche</strong> NeuroImmersion, <em>CRNL-Inserm, équipe ImpAct</em>, Lyon</span></h5>
+<ul>
+<li>Développement et déploiement de solutions de Réalité Virtuelle dédiées aux Neurosciences</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Avril 2015 <br> Octobre 2013</span> <span><strong>Ingénieur d'Études</strong> ANR TACTIC, <em>CERV-ENIB</em>, Brest</span></h5>
+<ul>
+<li>Adaptation au contexte d'utilisation d'un système de Command and Control sur tablette tactile et étude des interactions sur dispositifs tactiles mobiles</li>
+</ul>
+</div>
+<div class="entry">
+<h5><span class="date">Septembre 2013 <br> Décembre 2011</span> <span><strong>Ingénieur d'Études</strong> ANR Corvette et I&amp;R Immersivité, <em>CERV-ENIB</em>, Brest</span></h5>
+<ul>
+<li>Mise en place de modèles d'utilisation du langage naturel pour la coordination d'action en environnement virtuel et adaptation d'un serious game de formation</li>
+<li>Réalisation de scénarios d'évaluation par magicien d'Oz</li>
+</ul>
+</div>
+</details>
+<div class="subsection">
+<h4>Communication et diffusion scientifique</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2025</span> <span><strong>IEEE VR 2025</strong>, Publicity Chair Member</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2023--</span> <span><strong>AFIHM</strong>, Secrétaire de l'association</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020--</span> <span><strong>AFXR (ex AFRV)</strong>, Secrétaire puis Trésorier de l'association</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020-2024</span> <span><strong>Talk Cyber CNI</strong>, <em>IMT Atlantique</em>. Gestion de la partie questions-réponses de keynotes mensuelles liées à la cybersécurité</span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Organisation d'événements</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2025, 2027</span> <span><strong>ACM SIGCHI</strong>, Organisation d'un atelier à ParaCHI 2025 et co-organisation d'un CHI POD Paris 2027</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2024--</span> <span><strong>AFXR-JFXR</strong>, Co-organisation des Journées Françaises de la XR (ex journées de l'AFRV)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020, 2025, 2026</span> <span><strong>Global-Code Game Jam</strong>, Co-organisation et encadrement durant une trentaine d'heures </span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2023--</span> <span><strong>Équipex+ CONTINUUM</strong>, Co-organisation des journées annuelles CONTINUUM</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2023</span> <span><strong>Département IAH, laboratoire LISN</strong>, Organisation d'ateliers Unity à destination des doctorants et enseignants-chercheurs, animation de la communauté</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2023</span> <span><strong>Conférence IHM'23</strong>, Co-organisation d'un atelier sur le design d'expériences collaboratives immersives</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>Conférence IHM'18</strong>, Membre de l'équipe logistique</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2015, 2017, 2018</span> <span><strong>Pint Of Science</strong>, Organisation du festival Pint Of Science à Brest</span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Jurys</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>Laval Virtual</strong>, Membre du jury des Laval Virtual Awards</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2024, 2025, 2026</span> <span><strong>Équipex+ CONTINUUM</strong>, Membre du jury de recrutement des ingénieurs CONTINUUM</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2023</span> <span><strong>AFIHM</strong>, Membre du jury du prix de thèse (relecture de deux manuscrits)</span></h5>
+</div>
+</details>
+</div>
+<h3>Enseignements</h3>
+<div class="subsection">
+<h4>Vacations et missions d'enseignement</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2026-2027</span> <span><strong>IUT d'Orsay</strong> TD, TP, <em>Bases de données et SQL</em>, S1 (45,5 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026-2027</span> <span><strong>IUT d'Orsay</strong> Projet, <em>Gestion de Projet Agile/GODOT</em>, S5 (27 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026-2027</span> <span><strong>Polytech Paris-Saclay</strong> CM, TP, <em>Réalité Virtuelle Interactive (Unity/WebXR)</em>, Eq. M2 (4 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>ENSTA-IPP</strong> TP, examen, <em>Programmation C</em>, S1 (12 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2025-2026</span> <span><strong>Polytech Paris-Saclay</strong> CM, TP et projet, <em>Réalité Virtuelle Interactive (Unity)</em>, Eq. M2 (16 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2025-2026</span> <span><strong>IUT d'Orsay</strong> TP, TD, Projet, <em>Conception orientée Objet &amp; projet Agile/Unity</em>, S3, S5 (59 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2024-2025</span> <span><strong>IUT d'Orsay</strong> TP, TD, Projet, <em>Conception orientée Objet &amp; projet Agile/Unity</em>, S3, S5 (61,5 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2024</span> <span><strong>Université Paris-Saclay</strong> TP, <em>Advanced Programming of Interactive Systems (JAVA)</em>, M1, (21 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2021-2022</span> <span><strong>IMT Atlantique</strong> Cours, TP, <em>Interactions 3D / Réalité Virtuelle (C#, Unity)</em>, Eq.M2 (30 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2021–2022</span> <span><strong>IMT Atlantique</strong> Cours, TP, <em>Analyse de données multimodales (C#, PSI/OpenSense)</em>,  Eq.M2 (8 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018-2019</span> <span><strong>IMT Atlantique</strong> TD, TP, <em>Mission doctorale d'enseignement (Python, Java)</em>, S1, S3 (32 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2017-2018</span> <span><strong>IMT Atlantique</strong> TD, TP, <em>Mission doctorale d'enseignement (UML, Objet)</em>, S1, S3 (64 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2016-2017</span> <span><strong>ENIB</strong> TP, TD, <em>Vacations UML/POO (Java et C++)</em>, S2 (45 heures)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2014-2015</span> <span><strong>ENIB</strong> Cours, TP, <em>Vacations UML</em>, S2 (20 heures)</span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Encadrements</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>Stage M2</strong>, <em>MaIAGE/LISN</em>, Co-encadrement : <em>Déploiement et évaluation d'un annotateur immersif et embarqué, application à la reconnaissance d'entité</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>Stage M2</strong>, <em>LISN</em>, Co-encadrement : <em>PATRIA: PATrimoine Réel et Immersif Augmenté</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2022</span> <span><strong>Stage M2</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Évaluation de l'impact des indicateurs de collaboration dans un Environnement Virtuel Collaboratif</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2022</span> <span><strong>Stage S4</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Implémentation d'éléments stressants dans un Environnement Virtuel Collaboratif</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2021</span> <span><strong>PFE</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Implémentation de fonctions de focus dans un Environnement Virtuel Collaboratif</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2021</span> <span><strong>Stage Infographie</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Création d'assets pour Environnements Virtuels Collaboratifs</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020–2021</span> <span><strong>Stage M2</strong>, <em>Spin-UP (entreprise)</em>, Co-encadrement : <em>Implémentation d'un scénario de sensibilisation au risque en IRM dans un serious game</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020–2021</span> <span><strong>Projet S5</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Visualisation des lignes de champ d'une IRM en 3D</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020</span> <span><strong>Stage M2</strong>, <em>IMT Atlantique</em>, Co-encadrement : <em>Visualisation immersive de signaux faibles pour la détection d'intrusion</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>Stage S4</strong>, <em>IMT Atlantique</em>, <em>Développement d'un Force-Directed-Graph contextuel 3D</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2016</span> <span><strong>Stage M2</strong>, <em>INSERM-CRNL</em>, Co-encadrement : <em>Proposition d'une expérimentation immersive pour mesurer l'adaptation saccadique</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2015</span> <span><strong>Stage M2</strong>, <em>ENIB</em>, Co-encadrement : <em>Proposition d'un modèle de sélection hiérarchique pour un outil de Command and Control</em></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2015</span> <span><strong>Projet dernière année</strong>, <em>ENIB</em>, Co-encadrement : <em>Développement d'un outil de Command and Control sur Android, iOS et Windows Phone</em></span></h5>
+</div>
+</details>
+</div>
+<h3>Publications et relectures</h3>
+<p>La liste de mes publications est disponible sur ma page HAL : <a href="https://cv.archives-ouvertes.fr/alexandre-kabil">cv.archives-ouvertes.fr/alexandre-kabil</a> ou <a href="https://nextcloud.lisn.upsaclay.fr/index.php/s/iEEtRSG2AqME2az?openfile=true">ici</a></p>
+<div class="subsection">
+<h4>Conférences et journaux internationaux à comité de relecture</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2027</span> <span><strong>--- &quot;relecture en cours&quot; ---</strong>. <em>Accepted with major revisions</em> Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2025</span> <span><strong>System As A Collaborator (SAAC): a Framework for Modeling, Capturing and Augmenting Collaborative Activities in Extended Reality</strong>. Aurélien Léchappé, Aurélien Milliat, <strong>Alexandre Kabil</strong>, Mathieu Chollet, Cédric Dumas. <em>CASE - 2025 IEEE 21st International Conference on Automation Science and Engineering</em>. DOI : <a href="https://doi.org/10.1109/CASE58245.2025.11164117">10.1109/CASE58245.2025.11164117</a> · HAL : <a href="https://hal.science/hal-05309095v1">hal-05309095</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020</span> <span><strong>Alert Characterization by Non-Expert Users in a Cybersecurity Virtual Environment: a Usability Study</strong>. <strong>Alexandre Kabil</strong>, Thierry Duval, Nora Cuppens. <em>AVR 2020: 7th International Conference on Augmented Reality, Virtual Reality and Computer Graphics</em>. DOI : <a href="https://doi.org/10.1007/978-3-030-58465-8_6">10.1007/978-3-030-58465-8_6</a> · HAL : <a href="https://hal.science/hal-02891940v1">hal-02891940</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>From Cyber Security Activities to Collaborative Virtual Environments Practices through the 3D CyberCOP Platform</strong>. <strong>Alexandre Kabil</strong>, Thierry Duval, Nora Cuppens, Gérard Le Comte, Yoran Halgand, Christophe Ponchel. <em>ICISS 2018 : 14th International Conference on Information Systems Security</em>. DOI : <a href="https://doi.org/10.1007/978-3-030-05171-6_14">10.1007/978-3-030-05171-6_14</a> · HAL : <a href="https://hal.science/hal-01892161v1">hal-01892161</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>3D CyberCOP: a Collaborative Platform for Cybersecurity Data Analysis and Training</strong>. <strong>Alexandre Kabil</strong>, Thierry Duval, Nora Cuppens, Gérard Le Comte, Yoran Halgand, Christophe Ponchel. <em>CDVE 2018 : 15th International Conference on Cooperative Design, Visualization and Engineering</em>. DOI : <a href="https://doi.org/10.1007/978-3-030-00560-3_24">10.1007/978-3-030-00560-3_24</a> · HAL : <a href="https://hal.science/hal-01831965v1">hal-01831965</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>Science hackathons for cyberphysical system security research: putting CPS tesdbed platforms to good use</strong>. Simon Foley, Fabien Autrel, Edwin Bourget, Thomas Cledel, Stéphane Grunenwald, Jose Manuel Rubio Hernan, <strong>Alexandre Kabil</strong>, Raphaël Larsen, Vivien M. Rooney, Kristen Vanhulst. <em>CPS-SPC 2018 : Workshop on Cyber-Physical Systems Security and Privacy</em>. DOI : <a href="https://doi.org/10.1145/3564888.3264.897">10.1145/3564888.3264.897</a> · HAL : <a href="https://hal.science/hal-01911182v1">hal-01911182</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>Mind the Depth: Visual Perception of Shapes Is Better in Peripersonal Space</strong>. Elvio Blini, Clément Désoche, Roméo Salemme, <strong>Alexandre Kabil</strong>, Fadila Hadj-Bouziane, Alessandro Farnè. <em>Psychological Science</em>. DOI : <a href="https://doi.org/10.1177/0956797618795679">10.1177/0956797618795679</a> · HAL : <a href="https://hal.science/hal-02375852v1">hal-02375852</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2015</span> <span><strong>Contextual Interfaces for Operator-Simulator Interaction</strong>. <strong>Alexandre Kabil</strong>, Patrick Brézillon, Sébastien Kubicki. <em>9th International and Interdisciplinary Conference, CONTEXT 2015</em>. DOI : <a href="https://doi.org/10.1007/978-3-319-25591-0_36">10.1007/978-3-319-25591-0_36</a> · HAL : <a href="https://hal.science/hal-01264390v1">hal-01264390</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2015</span> <span><strong>RICHIE: A Step-by-step Navigation Widget to Enhance Broad Hierarchy Exploration on Handheld Tactile Devices</strong>. <strong>Alexandre Kabil</strong>, Sébastien Kubicki. <em>17th International Conference, HCI International 2015</em>. DOI : <a href="https://doi.org/10.1007/978-3-319-20916-6_19">10.1007/978-3-319-20916-6_19</a> · HAL : <a href="https://hal.science/hal-01264407v1">hal-01264407</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2014</span> <span><strong>Task-Oriented Conversational Behavior of Agents for Collaboration in Human-Agent Teamwork</strong>. Mukesh Barange, <strong>Alexandre Kabil</strong>, Camille de Keukelaere, Pierre Chevaillier. <em>PAAMS</em>. DOI : <a href="https://doi.org/10.1007/978-3-319-07551-8_3">10.1007/978-3-319-07551-8_3</a> · HAL : <a href="https://hal.science/hal-01165931v1">hal-01165931</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2014</span> <span><strong>Communicative Capabilities of Agents for the Collaboration in a Human-Agent Team</strong>. Mukesh Barange, <strong>Alexandre Kabil</strong>, Camille de Keukelaere, Pierre Chevaillier. <em>The Seventh International Conference on Advances in Computer-Human Interactions</em>. HAL : <a href="https://hal.science/hal-01165932v1">hal-01165932</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2014</span> <span><strong>Collaborative Behaviour Modelling of Virtual Agents using Communication in a Mixed Human-Agent Teamwork</strong>. Mukesh Barange, <strong>Alexandre Kabil</strong>, Camille de Keukelaere, Pierre Chevaillier. <em>International Journal On Advances in Intelligent Systems</em>. HAL : <a href="https://hal.science/hal-01165926v1">hal-01165926</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2013</span> <span><strong>Échange de Connaissances entre Utilisateurs et Agents Autonomes dans les EVFC</strong>. Mukesh Barange, Rozenn Bouville Berthelot, Pierre Chevaillier, Camille de Keukelaere, Valérie Gouranton, <strong>Alexandre Kabil</strong>, Thomas Lopez, Florian Nouviale, Bruno Arnaldi. <em>Journées de l'Association Française de la Réalité Virtuelle</em>. HAL : <a href="https://hal.science/hal-00920735v1">hal-00920735</a></span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Workshops internationaux</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2021</span> <span><strong>CyberCopter: a 3D helical visualisation for periodic signals of cyber attacks</strong>. Nicolas Delcombel, <strong>Alexandre Kabil</strong>, Thierry Duval, Marc-Oliver Pahl. <em>VR4Sec 2021 (Security for XR and XR for Security)</em>. HAL : <a href="https://hal.science/hal-03402671v1">hal-03402671</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2021</span> <span><strong>Training and Data Analysis use cases for Cybersecurity through Mixed Reality Applications</strong>. <strong>Alexandre Kabil</strong>, Thierry Duval, Marc-Oliver Pahl. <em>VR4Sec 2021 (Security for XR and XR for Security)</em>. HAL : <a href="https://hal.science/hal-03402688v1">hal-03402688</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2018</span> <span><strong>Why should we use 3D Collaborative Virtual Environments for Cyber Security?</strong>. <strong>Alexandre Kabil</strong>, Thierry Duval, Nora Cuppens, Gérard Le Comte, Yoran Halgand, Christophe Ponchel. <em>3DCVE 2018 : IEEE Fourth VR International Workshop on Collaborative Virtual Environments</em>. DOI : <a href="https://doi.org/10.1109/3DCVE.2018.8637109">10.1109/3DCVE.2018.8637109</a> · HAL : <a href="https://hal.science/hal-01770064v1">hal-01770064</a></span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Autres articles</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>Annotation manuelle de texte en environnement virtuel : du navigateur au casque</strong>. <strong>Alexandre Kabil</strong>, David Adamov, Arnaud Férré. HAL : <a href="https://hal.science/hal-05776372v1">hal-05776372</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>Conférences hybrides multi-sites en Interaction Humain-Machine : actions en cours et scénarios futurs</strong>. <strong>Alexandre Kabil</strong>. HAL : <a href="https://hal.science/hal-05776097v1">hal-05776097</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2025</span> <span><strong>Imaginer le futur des conférences en IHM - le cas de ParaCHI</strong>. Laetitia Bornes, <strong>Alexandre Kabil</strong>. <em>IHM'25 - 36e Conférence Internationale Francophone sur l'Interaction Humain-Machine</em>. HAL : <a href="https://hal.science/hal-05295735v1">hal-05295735</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2024</span> <span><strong>CONTINUUM, the French Research Infrastructure for Collaborative Interaction and Visualisation</strong>. <strong>Alexandre Kabil</strong>, Ronan Gaugne, Michel Beaudouin-Lafon. <em>ERCIM News</em>. HAL : <a href="https://hal.science/hal-04867799v1">hal-04867799</a></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2017</span> <span><strong>CyberCOP3D : Visualisation Collaborative et Immersive pour la cybersécurité</strong>. <strong>Alexandre Kabil</strong>. <em>29ème conférence francophone sur l'Interaction Homme-Machine</em>. HAL : <a href="https://hal.science/hal-01577868v1">hal-01577868</a></span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Relecture d'articles scientifiques</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2027</span> <span><strong>ACM CHI (3)</strong></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2026</span> <span><strong>ACM CHI Posters (1), EuroVis (1)</strong></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2025</span> <span><strong>ACM CHI (1), ACM alt.CHI (2), EuroVis (1), PacificVis (1), DIS (1), IHM (1)</strong></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2022</span> <span><strong>IEEE VR (4)</strong></span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2020</span> <span><strong>International Conference on Cooperative Design (1)</strong></span></h5>
+</div>
+</details>
+</div>
+<h3>Compétences</h3>
+<div class="subsection">
+<h4>Techniques</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">Moteurs de jeu</span> <span><strong>Unity3D (14 ans)</strong>. Développement de plusieurs applications en réalité virtuelle pour la cybersécurité, les neurosciences, la collaboration...</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">Technologies immersives</span> <span><strong>OpenXR, WebXR, Motion Capture, Animation</strong>. Déploiement CAVEs et casques d'applications de Réalité Virtuelle, capture de mouvements et reprise d'animations</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">Développement</span> <span><strong>C#, C++, UML, Python, GIT, REST</strong>. Développement et gestion de projets informatiques </span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Gestion de projet</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">Outils</span> <span><strong>Resana, Visio, Fichiers, GRIST</strong>. Utilisation quotidienne de suites logicielles pour administrer des activités collectives</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">Pratiques</span> <span><strong>Agile, Comités opérationnels, suivi</strong>. Activité de gestion de personnels, de groupes de travail, de comités scientifiques. Rédaction et présentation de rapports d'activités.</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">Management</span> <span><strong>Formations CEGOS (Manager au quotidien et manager les situations difficiles)</strong>. Suivi et validation de formations au management</span></h5>
+</div>
+</details>
+</div>
+<div class="subsection">
+<h4>Langues</h4>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">Anglais</span> <span>Niveau B2 (TOEFL 573, 2011), parlé et lu</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">Allemand</span> <span>Notions</span></h5>
+</div>
+</details>
+</div>
+<h3>Diplômes et études</h3>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date">2020-2024</span> <span><strong>Qualification CNU</strong>, <em>Section 27 – Informatique</em>, n° 20227346001, obtenue le 31/01/2020, renouvellement en cours</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2016-2019</span> <span><strong>Thèse de doctorat en Informatique</strong>, <em>IMT Atlantique</em>, diplômé en décembre 2019. CyberCOP 3D : visualisation 3D interactive et collaborative de l'état de sécurité d'un système informatique</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2010-2011</span> <span><strong>Master Recherche en Informatique</strong>, <em>UBO – Rennes 1</em>, Systèmes Informatiques Centrés sur l'Humain, diplômé en septembre 2011</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2008-2011</span> <span><strong>Formation d'ingénieur</strong>, <em>ENSTA Bretagne (anciennement ENSIETA)</em>, Informatique et Automatique des Systèmes Embarqués, diplômé en septembre 2011</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date">2005-2008</span> <span><strong>Classes préparatoires aux grandes écoles</strong>, <em>MPSI-PCSI-PSI*</em>, région parisienne</span></h5>
+</div>
+</details>
+<h3>Loisirs et activités</h3>
+<details>
+<summary class="section-toggle">Afficher le détail</summary>
+<div class="entry">
+<h5><span class="date"></span> <span><strong>Guitare</strong>, Réparation, entretien et musique (20 ans)</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date"></span> <span><strong>Basse</strong>, Membre d'un groupe de reprise</span></h5>
+</div>
+<div class="entry">
+<h5><span class="date"></span> <span><strong>Lecture</strong>, Science-fiction, épistémologie</span></h5>
+</div>
+</details>
+</div>
+</body></html>

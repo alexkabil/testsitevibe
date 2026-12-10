@@ -7,7 +7,11 @@ description: "CV d'Alexandre Kabil, ingénieur de recherche RV et chef de projet
 
 # Curriculum Vitae
 
-**Ingénieur de Recherche RV, chef de projet Équipex+ CONTINUUM** — [{{ site.author.email }}](mailto:{{ site.author.email }}) · [ORCID](https://orcid.org/{{ site.author.orcid }})
+**Ingénieur de Recherche RV, chef de projet Équipex+ CONTINUUM**
+
+[{{ site.author.email }}](mailto:{{ site.author.email }}) · [{{ site.author.email_alt }}](mailto:{{ site.author.email_alt }}) · [LinkedIn]({{ site.author.linkedin }}) · [ORCID](https://orcid.org/{{ site.author.orcid }})
+
+📄 [**Version autonome du CV (HTML, imprimable en PDF)**]({{ '/assets/cv/cv_kabil.html' | relative_url }})
 
 ## Expériences professionnelles
 

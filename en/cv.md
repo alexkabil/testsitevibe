@@ -7,7 +7,11 @@ description: "CV of Alexandre Kabil, VR research engineer and CONTINUUM Équipex
 
 # Curriculum Vitae
 
-**VR Research Engineer, project manager of the CONTINUUM Équipex+** — [{{ site.author.email }}](mailto:{{ site.author.email }}) · [ORCID](https://orcid.org/{{ site.author.orcid }})
+**VR Research Engineer, project manager of the CONTINUUM Équipex+**
+
+[{{ site.author.email }}](mailto:{{ site.author.email }}) · [{{ site.author.email_alt }}](mailto:{{ site.author.email_alt }}) · [LinkedIn]({{ site.author.linkedin }}) · [ORCID](https://orcid.org/{{ site.author.orcid }})
+
+📄 [**Standalone CV (HTML, printable to PDF; French only)**]({{ '/assets/cv/cv_kabil.html' | relative_url }})
 
 ## Professional experience
 

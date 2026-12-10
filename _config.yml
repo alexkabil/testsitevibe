@@ -8,7 +8,9 @@ languages: ["fr", "en"]
 
 author:
   name: "Alexandre KABIL"
-  email: "alexandre.kabil@gmail.com"
+  email: "alexandre@kabil.fr"
+  email_alt: "alexandre.kabil@proton.me"
+  linkedin: "https://fr.linkedin.com/in/alexandre-kabil-103a881b"
   affiliation: "LISN-CNRS - Chef de projet Équipex+ CONTINUUM"
   orcid: "0000-0002-6240-6407"
   google_scholar: ""    # URL complète ; vide = lien masqué
