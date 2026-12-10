@@ -10,6 +10,18 @@
   url: { fr: /fr/recherche/, en: /en/research/ }
   title: { fr: Recherche, en: Research }
   children:
+    - ref: continuum
+      url: { fr: /fr/recherche/continuum/, en: /en/research/continuum/ }
+      title: { fr: CONTINUUM, en: CONTINUUM }
+    - ref: neuroimmersion
+      url: { fr: /fr/recherche/neuroimmersion/, en: /en/research/neuroimmersion/ }
+      title: { fr: NeuroImmersion, en: NeuroImmersion }
+    - ref: cybercop
+      url: { fr: /fr/recherche/cybercop/, en: /en/research/cybercop/ }
+      title: { fr: CyberCOP 3D, en: CyberCOP 3D }
+    - ref: saac
+      url: { fr: /fr/recherche/saac/, en: /en/research/saac/ }
+      title: { fr: SAAC, en: SAAC }
     - ref: corvette
       url: { fr: /fr/recherche/corvette/, en: /en/research/corvette/ }
       title: { fr: Projet Corvette, en: Corvette Project }
@@ -25,3 +37,13 @@
 - ref: contact
   url: { fr: /fr/contact/, en: /en/contact/ }
   title: { fr: Contact, en: Contact }
+- ref: hobbies
+  url: { fr: /fr/loisirs/, en: /en/hobbies/ }
+  title: { fr: Loisirs, en: Hobbies }
+  children:
+    - ref: guitars
+      url: { fr: /fr/loisirs/guitares/, en: /en/hobbies/guitars/ }
+      title: { fr: Guitares, en: Guitars }
+    - ref: prototypes
+      url: { fr: /fr/loisirs/prototypes/, en: /en/hobbies/prototypes/ }
+      title: { fr: Prototypes de test, en: Test prototypes }

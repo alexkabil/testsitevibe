@@ -9,5 +9,6 @@ permalink: /en/contact/
 ## 📧 Details
 
 - **Email**: [{{ site.author.email }}](mailto:{{ site.author.email }})
-- **Laboratory**: LISN-CNRS, Gif-sur-Yvette, France (Équipex+ CONTINUUM)
-- **Profiles**: [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil)
+- **Laboratory**: CNRS-LISN, Ex-Situ team, Gif-sur-Yvette, France
+- **ORCID**: [{{ site.author.orcid }}](https://orcid.org/{{ site.author.orcid }})
+- **Publications**: [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil)

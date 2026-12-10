@@ -2,24 +2,24 @@
 title: "Home"
 ref: home
 permalink: /en/
-description: "Research engineer in extended reality at LISN-CNRS: work, CV, teaching and publications."
+description: "VR research engineer and CONTINUUM Équipex+ project manager at LISN-CNRS."
 ---
 
 # Welcome
 
-I am a **research engineer in extended reality** at LISN-CNRS (Gif-sur-Yvette, France), with a PhD in computer science and an engineering degree from ENSTA Bretagne.
-Since 2022, I have been coordinating the thirty visualisation and interaction platforms of the **CONTINUUM** Équipex+ project.
-Browse my [CV]({{ '/en/cv/' | relative_url }}), my [research]({{ '/en/research/' | relative_url }}) and my [teaching]({{ '/en/teaching/' | relative_url }}).
+I am a **virtual reality research engineer** and **project manager of the CONTINUUM Équipex+** (CNRS-LISN, Ex-Situ team, Gif-sur-Yvette, France). With a PhD in computer science and an engineering degree from ENSTA Bretagne, I work on collaborative virtual environments, immersive visualisation and their uses in cybersecurity and neuroscience.
 
-## 🔬 Areas
+Browse my [CV]({{ '/en/cv/' | relative_url }}), [research projects]({{ '/en/research/' | relative_url }}), [teaching]({{ '/en/teaching/' | relative_url }}) and [publications]({{ '/en/publications/' | relative_url }}).
 
-- Collaborative virtual environments and extended reality
-- Immersive visualisation and interaction (HCI, touch, haptics)
-- Cybersecurity: 3D visualisation of security state, digital twins, cyber-physical systems
-- Virtual reality for neuroscience
+## 🔬 Projects
+
+- [**CONTINUUM**]({{ '/en/research/continuum/' | relative_url }}): national infrastructure for collaborative visualisation and interaction
+- [**NeuroImmersion**]({{ '/en/research/neuroimmersion/' | relative_url }}): virtual reality for neuroscience
+- [**CyberCOP 3D**]({{ '/en/research/cybercop/' | relative_url }}): collaborative 3D visualisation for cybersecurity
+- [**SAAC**]({{ '/en/research/saac/' | relative_url }}): System As A Collaborator
 
 ## 📅 News
 
-- **2026**: jury member of the Laval Virtual Awards; co-organiser of the XR days (AFXR).
-- **2025**: workshop at ParaCHI 2025; Publicity Chair of IEEE VR 2025.
-- **2024**: article "CONTINUUM, the French Research Infrastructure for Collaborative Interaction and Visualisation", ERCIM News no. 137.
+- **2027**: co-organiser of a CHI POD Paris; CHI paper accepted with major revisions.
+- **2026**: jury member of the Laval Virtual Awards; two new papers on annotation in virtual environments and hybrid conferences.
+- **2025**: workshop at ParaCHI 2025; Publicity Chair of IEEE VR 2025; SAAC paper at IEEE CASE 2025.

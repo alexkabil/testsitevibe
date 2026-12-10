@@ -2,104 +2,111 @@
 title: "CV"
 ref: cv
 permalink: /fr/cv/
-description: "CV complet d'Alexandre Kabil, ingénieur de recherche en réalité étendue."
+description: "CV d'Alexandre Kabil, ingénieur de recherche RV et chef de projet Équipex+ CONTINUUM."
 ---
 
 # Curriculum Vitae
 
-**Ingénieur de Recherche Réalité Étendue** — LISN-CNRS, Gif-sur-Yvette
-Bures-sur-Yvette (91) · [{{ site.author.email }}](mailto:{{ site.author.email }})
+**Ingénieur de Recherche RV, chef de projet Équipex+ CONTINUUM** — [{{ site.author.email }}](mailto:{{ site.author.email }}) · [ORCID](https://orcid.org/{{ site.author.orcid }})
 
 ## Expériences professionnelles
 
-| Période | Poste | Structure |
-|---|---|---|
-| Sept. 2022 – Août 2027 | **Ingénieur de Recherche** (CDD jusqu'en août 2027) | LISN-CNRS (Équipex+ CONTINUUM), Gif-sur-Yvette |
-| Juil. 2021 – Août 2022 | **Post-doctorant** | LS2N-Université de Nantes / IVADO (équipe PACCE), Nantes (1 an) et Montréal (2 mois) |
-| Janv. 2020 – Juin 2021 | **Post-doctorant** | Lab-STICC-IMT Atlantique (équipe IHSEV), Brest et Rennes |
-| Nov. 2016 – Déc. 2019 | **Doctorant** | Lab-STICC-IMT Atlantique (équipe IHSEV), Brest |
-| Juil. 2015 – Oct. 2016 | **Ingénieur de Recherche** | CRNL-Inserm (Plateforme Neuro-Immersion), Lyon |
-| Oct. 2013 – Avr. 2015 | **Ingénieur d'Études** | CERV-ENIB (projet ANR TACTIC), Brest |
-| Déc. 2011 – Sept. 2013 | **Ingénieur d'Études** | CERV-ENIB (ANR CORVETTE et projet Images et Réseaux IMMERSIVITE), Brest |
+<div class="timeline" markdown="1">
 
-### Détail des missions
+**Sept. 2022 – Août 2027 · Chef de projet Équipex+ CONTINUUM**, *CNRS-LISN, équipe Ex-Situ*, Gif-sur-Yvette
+- Organisation des comités opérationnels et coordination des plateformes du projet
+- Veilles technologiques et scientifiques, suivi des actions et rapports
+- Gestion d'un budget de 2 M€ : achats d'équipements
+- Encadrement de 4 ingénieurs et des groupes de travail
 
-- **Ingénieur de Recherche, LISN-CNRS (2022–2027)** : organisation du comité technique et coordination des trente plateformes du projet ; organisation des journées annuelles et des réunions de comités ; gestion d'un budget de 2 M€ (achats d'équipements, veille technologique) ; encadrement de 4 ingénieurs.
-- **Post-doctorat, LS2N (2021–2022)** : modélisation, implémentation et analyse d'indices de collaboration pour la réalisation d'une tâche dans un environnement virtuel collaboratif.
-- **Post-doctorat, Lab-STICC (2020–2021)** : étude du couplage d'un environnement virtuel collaboratif et de systèmes cyber-physiques simulés ou non.
-- **Doctorat (2016–2019)** : *CyberCOP 3D*, visualisation 3D interactive et collaborative de l'état de sécurité d'un système informatique.
-- **CRNL-Inserm (2015–2016)** : développement et déploiement de solutions de réalité virtuelle dédiées aux neurosciences ; administration des outils de gestion de projet.
-- **CERV-ENIB, TACTIC (2013–2015)** : adaptation d'un système de Command and Control à une tablette tactile et étude des interactions sur dispositifs tactiles mobiles.
-- **CERV-ENIB, CORVETTE (2011–2013)** : modèles d'utilisation du langage naturel pour la coordination d'action en environnement virtuel, adaptation d'un serious game de formation, scénarios d'évaluation.
+**Juil. 2021 – Août 2022 · Post-doctorant**, *IMT Atlantique-LS2N, équipe PACCE*, Nantes et Montréal (2 mois)
+- Modélisation, implémentation et analyse d'indices de collaboration pour la réalisation d'une tâche dans un environnement virtuel collaboratif (System As A Collaborator)
 
-### Organisation d'événements
+**Janv. 2020 – Juin 2021 · Post-doctorant**, *IMT Atlantique-Lab-STICC, équipe IHSEV*, Brest et Rennes
+- Étude du couplage d'un environnement virtuel collaboratif et de systèmes cyber-physiques simulés ou non
 
-| Date | Événement | Rôle |
-|---|---|---|
-| 2025–2027 | ACM SIGCHI | Organisation d'un atelier à ParaCHI 2025 et co-organisation probable d'un CHI POD 2027 |
-| 2024, 2025, 2026 | AFXR – JFXR | Co-organisation des journées de la XR (ex journées de l'AFRV) |
-| 2020, 2025, 2026 | Global-Code Game Jam | Co-organisation et encadrement (une trentaine d'heures) |
-| 2022–2026 | Équipex+ CONTINUUM | Logistique du projet, événements scientifiques et techniques, journées annuelles |
-| 2023 | Département IAH, LISN | Ateliers Unity pour doctorants et enseignants-chercheurs, animation de la communauté |
-| 2018 | Conférence IHM'18 | Participation à l'organisation de la logistique |
-| 2015, 2017, 2018 | Pint Of Science | Organisation du festival à Brest |
+**Nov. 2016 – Déc. 2019 · Doctorant**, *IMT Atlantique-Lab-STICC, équipe IHSEV*, Brest
+- CyberCOP 3D : visualisation 3D interactive et collaborative de l'état de sécurité d'un système informatique
 
-### Jurys
+**Juil. 2015 – Oct. 2016 · Ingénieur de Recherche NeuroImmersion**, *CRNL-Inserm, équipe ImpAct*, Lyon
+- Développement et déploiement de solutions de réalité virtuelle dédiées aux neurosciences
 
-- **2026** : Laval Virtual Awards, membre du jury.
-- **2024–2025** : Équipex+ CONTINUUM, jury de recrutement des ingénieurs.
-- **2023** : AFIHM, jury du prix de thèse (relecture de deux manuscrits).
+**Oct. 2013 – Avr. 2015 · Ingénieur d'Études ANR TACTIC**, *CERV-ENIB*, Brest
+- Adaptation au contexte d'utilisation d'un système de Command and Control sur tablette tactile et étude des interactions sur dispositifs tactiles mobiles
+
+**Déc. 2011 – Sept. 2013 · Ingénieur d'Études ANR Corvette et I&R Immersivité**, *CERV-ENIB*, Brest
+- Modèles d'utilisation du langage naturel pour la coordination d'action en environnement virtuel et adaptation d'un serious game de formation
+- Réalisation de scénarios d'évaluation par magicien d'Oz
+
+</div>
 
 ### Communication et diffusion scientifique
 
-- **2025** : IEEE VR 2025, membre de la Publicity Chair.
-- **Depuis 2023** : secrétaire de l'AFIHM et modérateur de la liste de diffusion.
-- **Depuis 2020** : secrétaire de l'AFXR (ex AFRV) et rédacteur de la lettre hebdomadaire *Rêveries*.
-- **Depuis 2020** : Talk Cyber CNI (IMT Atlantique), gestion des questions-réponses de keynotes mensuelles sur la cybersécurité.
-- **2018–2020** : Forum International de la Cybersécurité, présentation d'un prototype d'environnement virtuel collaboratif pour la cybersécurité.
-- **2017** : European Cyber Week, défi RCC « ma thèse en 180 secondes » : **première place**.
+- **2025** : IEEE VR 2025, Publicity Chair Member
+- **Depuis 2023** : AFIHM, secrétaire de l'association
+- **Depuis 2020** : AFXR (ex AFRV), secrétaire puis trésorier de l'association
+- **2020–2024** : Talk Cyber CNI (IMT Atlantique), gestion des questions-réponses de keynotes mensuelles liées à la cybersécurité
 
-### Prototypage, conception et formation
+### Organisation d'événements
 
-- **2020–2021** : Chaire Cyber CNI (IMT Atlantique), environnements virtuels couplés à des systèmes cyber-physiques (jumeaux numériques, SCADA, cyber-ranges).
-- **2020** : ENIB, atelier de conception d'interfaces tangibles pour la représentation du temps à différentes échelles.
-- **2014** : école d'été RV/RA du GDR-IGRV, participation et présentation de mes travaux.
+- **2025, 2027** : ACM SIGCHI, organisation d'un atelier à ParaCHI 2025 et co-organisation d'un CHI POD Paris 2027
+- **Depuis 2024** : AFXR-JFXR, co-organisation des Journées Françaises de la XR (ex journées de l'AFRV)
+- **2020, 2025, 2026** : Global-Code Game Jam, co-organisation et encadrement (une trentaine d'heures)
+- **Depuis 2023** : Équipex+ CONTINUUM, co-organisation des journées annuelles
+- **2023** : département IAH du LISN, ateliers Unity pour doctorants et enseignants-chercheurs, animation de la communauté
+- **2023** : conférence IHM'23, co-organisation d'un atelier sur le design d'expériences collaboratives immersives
+- **2018** : conférence IHM'18, équipe logistique
+- **2015, 2017, 2018** : Pint Of Science, organisation du festival à Brest
 
-## Enseignement
+### Jurys
 
-Voir le détail sur la page [Enseignements]({{ '/fr/enseignements/' | relative_url }}) : plus de 290 heures (IHM, Java, C#, Unity, UML/POO, SCRUM) et 12 stages et projets encadrés.
+- **2026** : Laval Virtual Awards, membre du jury
+- **2024, 2025, 2026** : Équipex+ CONTINUUM, jury de recrutement des ingénieurs
+- **2023** : AFIHM, jury du prix de thèse (relecture de deux manuscrits)
+
+## Enseignements
+
+Détail des cours et des encadrements sur la page [Enseignements]({{ '/fr/enseignements/' | relative_url }}) : IUT d'Orsay, Polytech Paris-Saclay, ENSTA-IPP, Université Paris-Saclay, IMT Atlantique, ENIB.
 
 ## Publications et relectures
 
-Liste complète sur [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil) et page [Publications]({{ '/fr/publications/' | relative_url }}).
+Liste complète sur la page [Publications]({{ '/fr/publications/' | relative_url }}), sur [HAL](https://cv.archives-ouvertes.fr/alexandre-kabil) ou [ici](https://nextcloud.lisn.upsaclay.fr/index.php/s/iEEtRSG2AqME2az?openfile=true).
 
 ## Compétences
 
+### Techniques
+
 | Domaine | Détail |
 |---|---|
-| Développement | **Unity3D (12 ans)**, C# (langage principal), C++, UML, Java, Python |
-| Technologies immersives | OpenXR, Vuforia, VICON, HAPTION : casques de réalité mixte, interfaces haptiques, capture de mouvements |
-| Communication | REST, PSI, ZeroMQ : liaison entre applications de réalité virtuelle et divers systèmes |
-| Gestion | Git, Osmose, SCRUM |
-| Langues | Anglais B2 (TOEFL 573, 2011), allemand : notions |
+| Moteurs de jeu | **Unity3D (14 ans)** : applications de réalité virtuelle pour la cybersécurité, les neurosciences, la collaboration… |
+| Technologies immersives | **OpenXR, WebXR, Motion Capture, Animation** : déploiement d'applications sur CAVEs et casques, capture de mouvements et reprise d'animations |
+| Développement | **C#, C++, UML, Python, Git, REST** : développement et gestion de projets informatiques |
+
+### Gestion de projet
+
+| Domaine | Détail |
+|---|---|
+| Outils | **Resana, Visio, Fichiers, GRIST** : utilisation quotidienne pour administrer des activités collectives |
+| Pratiques | **Agile, comités opérationnels, suivi** : gestion de personnels, de groupes de travail et de comités scientifiques ; rédaction et présentation de rapports d'activité |
+| Management | **Formations CEGOS** (Manager au quotidien ; Manager les situations difficiles) |
+
+### Langues
+
+- **Anglais** : niveau B2 (TOEFL 573, 2011), parlé et lu
+- **Allemand** : notions
 
 ## Diplômes et études
 
 | Période | Diplôme | Établissement |
 |---|---|---|
-| 2020 | **Qualification CNU**, section 27 – Informatique (n° 20227346001, obtenue le 31/01/2020, renouvellement en cours) | |
-| 2016–2019 | **Thèse de doctorat en informatique** (déc. 2019) — *CyberCOP 3D* | IMT Atlantique |
+| 2020–2024 | **Qualification CNU**, section 27 – Informatique (n° 20227346001, obtenue le 31/01/2020, renouvellement en cours) | |
+| 2016–2019 | **Thèse de doctorat en informatique** (déc. 2019) — *CyberCOP 3D : visualisation 3D interactive et collaborative de l'état de sécurité d'un système informatique* | IMT Atlantique |
 | 2010–2011 | **Master Recherche en informatique** (sept. 2011) — Systèmes informatiques centrés sur l'humain | UBO – Rennes 1 |
-| 2008–2011 | **Formation d'ingénieur** (sept. 2011) — Informatique et automatique des systèmes embarqués | ENSTA Bretagne |
+| 2008–2011 | **Formation d'ingénieur** (sept. 2011) — Informatique et automatique des systèmes embarqués | ENSTA Bretagne (ex ENSIETA) |
 | 2005–2008 | **Classes préparatoires** MPSI-PCSI-PSI* | région parisienne |
 
-## Exemples d'applications
+## Loisirs et activités
 
-- **ForensicVR** : analyse post-mortem d'attaque informatique sur un système cyber-physique. [Démo](https://alexkabil.github.io/ForensicNavigation/)
-- **Digital Twin XR** : jumeau numérique du bâtiment CENSYBLE d'IMT Atlantique (travail en cours). [Démo](https://alexkabil.github.io/CensybleTest/)
-- **CPS-REST-Unity** : modélisation d'un système industriel et visualisation des données SCADA via API REST. [Démo 1](https://alexkabil.github.io/DemoRestUnity/) · [Démo 2](https://alexkabil.github.io/DemoWaterPlant/)
-- **Fischertechnik collaboratif** : application collaborative d'analyse d'un système industriel. [Démo](https://alexkabil.github.io/TestWebApp/)
-
-## Centres d'intérêt
-
-Guitare (entretien, réparation, musique), lecture (science-fiction, épistémologie).
+- **Guitare** : réparation, entretien et musique (20 ans) — voir [Guitares]({{ '/fr/loisirs/guitares/' | relative_url }})
+- **Basse** : membre d'un groupe de reprise
+- **Lecture** : science-fiction, épistémologie
