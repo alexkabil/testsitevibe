@@ -9,6 +9,8 @@ description: "Ingénieur de recherche RV et chef de projet Équipex+ CONTINUUM a
 
 Je suis **ingénieur de recherche en réalité virtuelle** et **chef de projet de l'Équipex+ CONTINUUM** (CNRS-LISN, équipe Ex-Situ, Gif-sur-Yvette). Docteur en informatique et ingénieur ENSTA Bretagne, je travaille sur les environnements virtuels collaboratifs, la visualisation immersive et leurs usages en cybersécurité et en neurosciences.
 
+Test [webxr]({{ '/assets/web/webxr-test.html' | absolute_url }})
+
 Retrouvez mon [CV]({{ '/fr/cv/' | relative_url }}), mes [projets de recherche]({{ '/fr/recherche/' | relative_url }}), mes [enseignements]({{ '/fr/enseignements/' | relative_url }}) et mes [publications]({{ '/fr/publications/' | relative_url }}).
 
 ## 🔬 Projets
