@@ -32,7 +32,9 @@ const adresses = new Map(), enCours = new Map();
 async function contenu(chemin) {
   const f = index[chemin];
   if (!f) throw new Error(`Fichier absent du coffre : ${chemin}`);
-  return dechiffrer(f.nom, await lire(f.nom));
+  const octets = await dechiffrer(f.nom, await lire(`${f.nom}?v=${f.v}`));
+  if (!f.z) return octets;
+  return new Uint8Array(await new Response(new Blob([octets]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 }
 /** Adresse utilisable d'un fichier : tout de suite s'il est en mémoire, sinon une promesse. */
 function adresse(chemin) {
@@ -80,7 +82,7 @@ $('porte-formulaire').addEventListener('submit', async ev => {
 (async () => {
   // Le navigateur ne déchiffre que sur une adresse sécurisée.
   if (!window.isSecureContext && location.protocol === 'http:') { location.replace(location.href.replace(/^http:/, 'https:')); return; }
-  if (!window.crypto?.subtle) { etat('Ce navigateur ne sait pas ouvrir cette page. Essaie avec une version récente.', true); return; }
+  if (!window.crypto?.subtle || !window.DecompressionStream) { etat('Ce navigateur ne sait pas ouvrir cette page. Essaie avec une version récente.', true); return; }
   let brute = null;
   try { brute = sessionStorage.getItem(SESSION); } catch { /* idem */ }
   if (brute) {
