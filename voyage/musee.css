@@ -56,7 +56,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .entrer .second { background: none; color: #fff; }
 .entrer button:disabled { opacity: .45; cursor: progress; }
 .accueil dl { margin: 32px 0 0; display: grid; gap: 8px; }
-.accueil dl div { display: grid; grid-template-columns: 96px 1fr; }
+.accueil dl div { display: grid; grid-template-columns: 116px 1fr; }
 .accueil dt { color: #c3d0d8; }
 .accueil dd { margin: 0; }
 .etat { min-height: 1.4em; margin: 24px 0 0; color: #c3d0d8; font-size: .9375rem; }
