@@ -29,6 +29,46 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # TEMPORAIRE : l'espace OVH (100 Mo) est plein. Efface www/voyage avant l'envoi,
+      # et seulement si le dossier ne contient que les fichiers du carnet chiffré.
+      - name: Vider l'ancien carnet de voyage sur OVH
+        env:
+          FTP_SERVEUR: ${{ secrets.OVH_FTP_SERVER }}
+          FTP_COMPTE: ${{ secrets.OVH_FTP_USER }}
+          FTP_MDP: ${{ secrets.OVH_FTP_PASSWORD }}
+        run: |
+          python3 - <<'FIN'
+          import os, re, sys
+          from ftplib import FTP, error_perm
+          BASE = "www/voyage"
+          PAGES = {"index.html", "musee.html", "coffre.js", "coffre.css", "style.css", "musee.css"}
+          COFFRE = re.compile(r"([0-9a-f]{24}|index)\.bin|cle\.json")
+          ftp = FTP(os.environ["FTP_SERVEUR"], timeout=60)
+          ftp.login(os.environ["FTP_COMPTE"], os.environ["FTP_MDP"])
+          def lister(chemin):
+              return [(n, f["type"]) for n, f in ftp.mlsd(chemin) if f["type"] not in ("cdir", "pdir")]
+          try:
+              racine = lister(BASE)
+          except error_perm as e:
+              if not str(e).startswith("550"):
+                  raise
+              print("Rien à vider"); sys.exit(0)
+          coffre = lister(BASE + "/coffre") if ("coffre", "dir") in racine else []
+          inattendus = [n for n, t in racine if (n, t) != ("coffre", "dir") and not (t == "file" and n in PAGES)]
+          inattendus += ["coffre/" + n for n, t in coffre if not (t == "file" and COFFRE.fullmatch(n))]
+          if inattendus:
+              sys.exit(f"Arrêt sans rien effacer : {len(inattendus)} élément(s) inattendu(s) dans {BASE}")
+          for n, _ in coffre:
+              ftp.delete(f"{BASE}/coffre/{n}")
+          if ("coffre", "dir") in racine:
+              ftp.rmd(BASE + "/coffre")
+          for n, t in racine:
+              if t == "file":
+                  ftp.delete(f"{BASE}/{n}")
+          ftp.rmd(BASE)
+          print(f"{len(coffre) + sum(t == 'file' for _, t in racine)} fichiers effacés dans {BASE}")
+          FIN
+
       - name: Envoyer sur OVH
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
