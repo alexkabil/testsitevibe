@@ -1,0 +1,17 @@
+/* Porte d'entrée : la plaque de gare de l'application, seule au milieu de la page. */
+.porte { position: fixed; inset: 0; z-index: 100; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 20px; overflow: auto; background: #dfe6ea; color: #fff; font-family: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif; }
+.porte > div { width: min(400px, 100%); padding: 28px; background: #14242e; border-radius: 6px; }
+.porte h1 { margin: 0; font-size: 1.875rem; font-weight: 600; line-height: 1.1; text-wrap: balance; }
+.porte p { margin: 8px 0 0; color: #c3d0d8; line-height: 1.4; }
+.porte form { margin-top: 24px; }
+.porte label { display: block; margin-bottom: 6px; }
+.porte .ligne { display: flex; gap: 8px; }
+.porte input { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid #fff; border-radius: 4px; background: #fff; color: #14242e; font: inherit; }
+.porte button { height: 44px; padding: 0 18px; border: 1px solid #fff; border-radius: 4px; background: none; color: #fff; font: inherit; cursor: pointer; }
+.porte button:hover { background: #2a4252; }
+.porte button:disabled { opacity: .5; cursor: progress; }
+.porte :focus-visible { outline: 3px solid #6fb1ff; outline-offset: 2px; }
+.porte .etat { min-height: 1.4em; margin-top: 10px; font-size: .9375rem; }
+.porte .etat.erreur { color: #ffb3bd; }
+.porte a { color: #fff; text-underline-offset: 3px; }
+.porte .retour { margin-top: 16px; font-size: .9375rem; }

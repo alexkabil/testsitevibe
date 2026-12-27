@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet de voyage</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin">
+<link rel="stylesheet" href="musee.css">
+<script type="importmap">
+{
+  "imports": { "three": "https://unpkg.com/three@0.188.0/build/three.module.js" },
+  "integrity": {
+    "https://unpkg.com/three@0.188.0/build/three.module.js": "sha384-9vh2m9jxTBz7Nzrn3F+w6G9U6cEKYWz38+lP7eUnwU1v/P+0IOKINWHo2k8Q4SnX",
+    "https://unpkg.com/three@0.188.0/build/three.core.js": "sha384-VLRUfTdVxHZhG/FAIK9aHlL1CRYMWaGD5M8ifi/oH8xU4OLsSkV+BmRK97htvynD"
+  }
+}
+</script>
+<link rel="stylesheet" href="coffre.css">
+</head>
+<body>
+<main class="porte" id="porte">
+  <div>
+    <h1>Carnet de voyage</h1>
+    <p>Cette page est privée.</p>
+    <form id="porte-formulaire">
+      <label for="porte-mdp">Mot de passe</label>
+      <div class="ligne"><input type="password" id="porte-mdp" autocomplete="current-password" aria-describedby="porte-etat" readonly><button type="submit" id="porte-ouvrir" disabled>Ouvrir</button></div>
+      <p class="etat" id="porte-etat" role="status"></p>
+    </form>
+    <noscript><p>Cette page a besoin de JavaScript.</p></noscript>
+    <p class="retour"><a href="../">Retour au site</a></p>
+  </div>
+</main>
+<script src="coffre.js" data-page="musee.html"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet de voyage</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css"
+      integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="coffre.css">
+</head>
+<body>
+<main class="porte" id="porte">
+  <div>
+    <h1>Carnet de voyage</h1>
+    <p>Cette page est privée.</p>
+    <form id="porte-formulaire">
+      <label for="porte-mdp">Mot de passe</label>
+      <div class="ligne"><input type="password" id="porte-mdp" autocomplete="current-password" aria-describedby="porte-etat" readonly><button type="submit" id="porte-ouvrir" disabled>Ouvrir</button></div>
+      <p class="etat" id="porte-etat" role="status"></p>
+    </form>
+    <noscript><p>Cette page a besoin de JavaScript.</p></noscript>
+    <p class="retour"><a href="../">Retour au site</a></p>
+  </div>
+</main>
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"
+        integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="coffre.js" data-page="index.html"></script>
+</body>
+</html>

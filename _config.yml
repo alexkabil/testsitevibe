@@ -36,3 +36,6 @@ defaults:
     values: { layout: "page", lang: "fr" }
   - scope: { path: "en" }
     values: { layout: "page", lang: "en" }
+  # Carnet de voyage protégé par mot de passe : absent du plan du site
+  - scope: { path: "voyage" }
+    values: { sitemap: false }

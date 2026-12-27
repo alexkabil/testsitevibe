@@ -1,0 +1,103 @@
+/* Même langage que la carte : plaque de gare sombre, lettres DIN. */
+:root {
+  --encre: #14242e;
+  --sourdine: #566773;
+  --neige: #eaeff2;
+  --filet: #cdd6dc;
+  --prune: #7d2b4f;
+  color-scheme: light;
+  font-family: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: #0c1419; color: var(--encre); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #6fb1ff; outline-offset: 2px; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
+
+#vue { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; }
+#vue.saisi { cursor: grabbing; }
+#vue.cible { cursor: pointer; }
+.voile { position: fixed; inset: 0; background: #0c1419; opacity: 0; pointer-events: none; transition: opacity .28s; }
+.voile.ferme { opacity: 1; }
+
+.plaque { position: fixed; top: 16px; left: 16px; width: min(330px, calc(100% - 32px)); padding: 14px 16px; background: var(--encre); color: #fff; border-radius: 6px; pointer-events: none; }
+.plaque h2 { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.15; text-wrap: balance; }
+.plaque p { margin: 6px 0 0; color: #c3d0d8; font-size: .9375rem; line-height: 1.35; }
+.plaque .numero { margin: 0 0 2px; font-size: .875rem; }
+.plaque.discrete { width: auto; padding: 8px 14px; }
+.plaque.discrete h2 { font-size: 1.0625rem; }
+.plaque.discrete p { display: none; }
+
+.outils { position: fixed; top: 16px; right: 16px; display: flex; gap: 6px; }
+.outils button, .outils a { display: grid; place-items: center; min-height: 40px; padding: 8px 14px; border: 0; border-radius: 6px; background: var(--encre); color: #fff; text-decoration: none; font-size: .9375rem; white-space: nowrap; }
+.outils button:hover, .outils a:hover { background: #2a4252; }
+.outils [aria-pressed="true"] { background: #fff; color: var(--encre); }
+.outils [aria-pressed="true"]:hover { background: var(--neige); }
+.chargement { position: fixed; right: 16px; bottom: 12px; margin: 0; padding: 4px 10px; border-radius: 4px; background: #14242ecc; color: #fff; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+
+.cartel { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; width: min(620px, calc(100% - 24px)); padding: 10px 8px; background: #fff; border-radius: 6px; box-shadow: 0 4px 24px #0006; }
+.cartel > button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 4px; background: none; }
+.cartel > button:hover { background: var(--neige); }
+.cartel-texte { flex: 1; min-width: 0; padding: 0 8px; }
+.cartel h3 { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+.cartel p { margin: 2px 0 0; color: var(--sourdine); font-size: .9375rem; }
+.cartel .liens { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; }
+.liens button, .liens a { padding: 2px 0; border: 0; background: none; color: var(--encre); font-size: .9375rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--prune); text-decoration-thickness: 2px; }
+
+.accueil { position: fixed; inset: 0; display: grid; align-items: center; padding: 24px clamp(20px, 7vw, 110px); background: linear-gradient(90deg, #0c1419f2 0, #0c1419d9 34%, #0c141900 72%); color: #fff; overflow: auto; transition: opacity .5s; }
+.accueil.parti { opacity: 0; pointer-events: none; }
+.accueil > div { max-width: 440px; }
+.accueil h1 { margin: 0; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 600; line-height: 1.02; letter-spacing: -.01em; text-wrap: balance; }
+.dates { margin: 12px 0 28px; color: #c3d0d8; font-size: 1.125rem; }
+.entrer { display: flex; flex-wrap: wrap; gap: 10px; }
+.entrer button { min-height: 48px; padding: 10px 22px; border: 1px solid #fff; border-radius: 6px; background: #fff; color: var(--encre); font-size: 1.0625rem; }
+.entrer .second { background: none; color: #fff; }
+.entrer button:disabled { opacity: .45; cursor: progress; }
+.accueil dl { margin: 32px 0 0; display: grid; gap: 8px; }
+.accueil dl div { display: grid; grid-template-columns: 96px 1fr; }
+.accueil dt { color: #c3d0d8; }
+.accueil dd { margin: 0; }
+.etat { min-height: 1.4em; margin: 24px 0 0; color: #c3d0d8; font-size: .9375rem; }
+.etat a { color: #fff; }
+
+dialog { border: 0; padding: 0; }
+dialog::backdrop { background: #0c1419b3; }
+.plan { width: min(980px, calc(100vw - 24px)); max-height: calc(100vh - 24px); border-radius: 8px; color: var(--encre); overflow: hidden; }
+.plan[open] { display: flex; flex-direction: column; }
+.plan-tete { display: flex; justify-content: space-between; align-items: center; padding: 12px 12px 12px 24px; border-bottom: 1px solid var(--filet); }
+.plan-tete h2 { margin: 0; font-size: 1.375rem; font-weight: 600; }
+.plan-tete button { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 4px; background: none; }
+.plan-tete button:hover { background: var(--neige); }
+.plan-corps { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); min-height: 0; overflow: hidden; }
+#plan-dessin { padding: 20px 24px; }
+#plan-dessin svg { width: 100%; height: auto; max-height: 68vh; stroke: none; }
+#plan-dessin .piece { fill: var(--neige); stroke: var(--encre); stroke-width: .18; cursor: pointer; }
+#plan-dessin .piece:hover, #plan-dessin g.ici .piece { fill: #cfe0ee; }
+#plan-dessin .passage { stroke: #fff; stroke-width: .7; }
+#plan-dessin text { font-size: 1.5px; fill: var(--encre); text-anchor: middle; pointer-events: none; stroke: none; }
+#plan-dessin .tableau { stroke: var(--prune); stroke-width: .32; stroke-linecap: round; }
+#plan-dessin .visiteur { fill: var(--prune); stroke: #fff; stroke-width: .25; }
+#plan-liste { overflow: auto; padding: 12px 24px 24px 0; }
+#plan-liste h3 { margin: 14px 0 4px; font-size: 1rem; }
+#plan-liste h3 button { padding: 0; border: 0; background: none; font-weight: 600; text-align: left; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--filet); }
+#plan-liste ul { list-style: none; margin: 0; padding: 0; }
+#plan-liste li button { width: 100%; padding: 4px 8px; margin-left: -8px; border: 0; border-radius: 4px; background: none; color: var(--sourdine); text-align: left; font-size: .9375rem; }
+#plan-liste li button:hover { background: var(--neige); color: var(--encre); }
+
+.plein { width: 100vw; height: 100vh; max-width: none; max-height: none; background: #0b1419; }
+.plein img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.plein button { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 4px; background: #fff; }
+
+@media (max-width: 760px) {
+  .plaque { top: 64px; left: 8px; padding: 10px 12px; width: min(280px, calc(100% - 16px)); }
+  .plaque h2 { font-size: 1.125rem; }
+  .plaque p:last-child { display: none; }
+  .outils { top: 8px; right: 8px; left: 8px; }
+  .outils > * { flex: 1; padding: 8px 6px !important; }
+  .accueil { background: #0c1419d9; }
+  .plan-corps { display: block; overflow: auto; }
+  #plan-liste { padding: 0 24px 24px; overflow: visible; }
+}
+@media (prefers-reduced-motion: reduce) { .voile, .accueil { transition: none; } }
